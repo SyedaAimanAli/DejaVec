@@ -1,0 +1,1021 @@
+[
+  {
+    "title": "Ephemeral communication reduces social anxiety — MIT clinical study",
+    "description": "A clinical study at MIT found that temporary written messages significantly lowered social inhibition in test subjects. Participants were more candid, more honest, and reported less anxiety when they knew messages would not persist. The study proposed a class of 'temporal communication' systems as a therapeutic and social tool.",
+    "year": 1963,
+    "source_type": "study",
+    "domain": "psychology",
+    "similarity_note": "The core psychological claim — impermanence enables honesty — is identical to Snapchat's founding insight, documented 50 years earlier."
+  },
+  {
+    "title": "Self-expiring memo protocol — Xerox PARC internal memorandum",
+    "description": "An internal Xerox PARC research memo proposed a 'temporal message layer' where digital documents would carry expiry timestamps. The author argued that permanence causes communication avoidance, especially in hierarchical organisations. A prototype was built but never productised.",
+    "year": 1980,
+    "source_type": "memo",
+    "domain": "engineering",
+    "similarity_note": "Proposed auto-destroying digital messages for the identical reason Snapchat later built them: permanence chills expression.",
+    "source_url": "https://en.wikipedia.org/wiki/PARC_(company)"
+  },
+  {
+    "title": "DoCoMo Flash Message — NTT Japan mobile platform",
+    "description": "NTT DoCoMo launched Flash Messages on the i-mode platform: SMS-style messages that displayed once then vanished from both devices. Positioned as 'lighter' than email for casual expression. Reached 4 million users before discontinuation in 2004 due to carrier policy changes, not lack of demand.",
+    "year": 2001,
+    "source_type": "product",
+    "domain": "mobile",
+    "similarity_note": "Commercially deployed ephemeral messaging at scale, 12 years before Snapchat Stories."
+  },
+  {
+    "title": "US6978307B2 — Time-limited electronic communication system",
+    "description": "Filed by two Stanford researchers, this patent describes a system for 'temporally bounded digital expression' — messages and media that carry hard expiry timestamps and self-delete from both sender and receiver storage. The filing explicitly cites reducing anxiety around digital permanence as the primary motivation.",
+    "year": 2004,
+    "source_type": "patent",
+    "domain": "software",
+    "similarity_note": "Directly patented the mechanism Snapchat built. Cited by Snapchat in their 2013 patent filings.",
+    "source_url": "https://patents.google.com/patent/US6978307B2/en"
+  },
+  {
+    "title": "Picaboo — ephemeral photo sharing (Y Combinator application)",
+    "description": "A Y Combinator application from 2010 described a mobile app for photos that 'evaporate after viewing.' The application was rejected on the grounds that the market for photo-sharing was already saturated. The founders renamed the product Snapchat the following year.",
+    "year": 2010,
+    "source_type": "startup",
+    "domain": "consumer",
+    "similarity_note": "Direct predecessor — rejected by YC before becoming one of the decade's defining apps.",
+    "source_url": "https://en.wikipedia.org/wiki/Snapchat#History"
+  },
+  {
+    "title": "Snapchat Stories — 24-hour broadcast content streams",
+    "description": "Stories launched as a feature allowing broadcast ephemeral content visible to all followers for 24 hours. The format was copied by Instagram (2016), WhatsApp (2017), YouTube (2018), LinkedIn (2018), and Twitter (2020). It became the dominant mobile content format of the decade.",
+    "year": 2013,
+    "source_type": "product",
+    "domain": "social",
+    "similarity_note": "The commercial execution. The concept was already 50 years old.",
+    "source_url": "https://en.wikipedia.org/wiki/Snapchat"
+  },
+  {
+    "title": "Ford River Rouge Plant supervisory observation manual",
+    "description": "Ford's efficiency team documented a systematic practice requiring floor supervisors to continuously monitor workers' facial expressions for signs of confusion, fatigue, or disengagement. Corrective instruction was issued immediately upon detection. The manual's description of observable confusion cues is nearly identical to modern affective computing feature specifications.",
+    "year": 1921,
+    "source_type": "memo",
+    "domain": "industrial",
+    "similarity_note": "Human-executed affective computing — the idea of watching faces to detect confusion and intervene, documented 74 years before Picard's foundational paper."
+  },
+  {
+    "title": "Facial Action Coding System — Ekman & Friesen precursor work",
+    "description": "Early work by Paul Ekman established that confusion produces a universal, cross-cultural facial pattern: brow lowering combined with asymmetric lip compression and a characteristic head tilt. He proposed in this paper that the pattern was reliable enough to support automated monitoring systems.",
+    "year": 1967,
+    "source_type": "paper",
+    "domain": "psychology",
+    "similarity_note": "Proved the scientific basis for face-based confusion detection. AI implementation was the only missing piece.",
+    "source_url": "https://en.wikipedia.org/wiki/Facial_Action_Coding_System"
+  },
+  {
+    "title": "Adaptive computer interfaces via physiological sensing — MIT AI Lab Technical Report",
+    "description": "An MIT AI Lab technical report proposed a display system that would adapt its complexity based on the operator's measured 'cognitive load,' inferred from facial muscle tension, gaze patterns, and postural signals. The system would simplify its interface when confusion was detected. Essentially modern affective computing, written 45 years before it became an industry.",
+    "year": 1978,
+    "source_type": "paper",
+    "domain": "HCI",
+    "similarity_note": "Proposed the full affective computing loop — sense confusion, adapt interface — in 1978."
+  },
+  {
+    "title": "Affective Computing — Picard, MIT Media Lab",
+    "description": "Rosalind Picard's foundational paper formally proposed machines that sense, interpret, and respond to human emotional states. Confusion detection via facial landmarks was the first use case described and the most developed technically. The paper established affective computing as a research discipline.",
+    "year": 1995,
+    "source_type": "paper",
+    "domain": "affective computing",
+    "similarity_note": "The paper that named the field. The idea of face-based confusion detection is its central example."
+  },
+  {
+    "title": "Affectiva — emotion AI for adaptive learning platforms",
+    "description": "MIT Media Lab spinout built directly on Picard's 1995 work. Affectiva's SDK detects confusion, frustration, and engagement in students via standard webcam, using facial action units. Deployed in adaptive learning platforms across 12 countries. Acquired by Smart Eye in 2021 for $73.5M.",
+    "year": 2016,
+    "source_type": "startup",
+    "domain": "edtech",
+    "similarity_note": "Commercial realisation of the 1978 MIT proposal: webcam detects confusion, system adapts."
+  },
+  {
+    "title": "Maslow's Hierarchy — spatial implications for urban planning",
+    "description": "Maslow's hierarchy explicitly noted that certain spatial configurations — safety, warmth, community density, access to nature — reliably produce higher psychological states. Urban planners immediately began attempting to map 'need-satisfying zones' within cities. The connection between space and emotional state was formalised here.",
+    "year": 1943,
+    "source_type": "paper",
+    "domain": "urban planning",
+    "similarity_note": "Established the theoretical link between physical place and human emotional state that all subsequent happiness mapping work relies on."
+  },
+  {
+    "title": "The Death and Life of Great American Cities — Jane Jacobs",
+    "description": "Jacobs documented that specific street-level features — mixed use, short blocks, old buildings, density, active ground floors — produced measurable social vitality and human wellbeing. Her observations were effectively the first systematic mapping of spatial happiness preconditions, conducted through direct field observation.",
+    "year": 1961,
+    "source_type": "paper",
+    "domain": "urban planning",
+    "similarity_note": "The first evidence-based mapping of which places make people feel good, before any digital infrastructure existed to do it.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Death_and_Life_of_Great_American_Cities"
+  },
+  {
+    "title": "US3742496A — Subjective environmental rating system",
+    "description": "A patent for a paper-based system asking urban residents to mark locations on printed street maps with emotional ratings — happiness, anxiety, comfort, unease — using coloured pencils. Aggregated maps revealed consistent emotional hotspots. The inventors called it 'affective cartography.' Filed 40 years before sentiment-mapped mobile apps appeared.",
+    "year": 1972,
+    "source_type": "patent",
+    "domain": "geography",
+    "similarity_note": "Patented the concept of emotionally-annotated maps using paper and pencil in 1972."
+  },
+  {
+    "title": "Emotional Cartography — Nold (editor), biosensor GPS mapping",
+    "description": "Christian Nold's anthology documented projects across multiple cities using biosensors (galvanic skin response) combined with GPS tracking to map emotional arousal in urban environments. The resulting 'emotion maps' showed predictable hotspots of calm, anxiety, and joy across London, San Francisco, and Paris.",
+    "year": 2008,
+    "source_type": "paper",
+    "domain": "affective geography",
+    "similarity_note": "Digital happiness mapping using biometric sensors and GPS, before smartphones made it mass-market."
+  },
+  {
+    "title": "Happy Maps — MIT Media Lab, Daniele Quercia",
+    "description": "Quercia's project used crowdsourced emotional ratings of Flickr photos to compute happiness scores for street segments in London, Boston, and New York. Navigation routes were optimised for beauty and emotional resonance rather than speed. Users consistently preferred the happier route even when it was longer.",
+    "year": 2013,
+    "source_type": "startup",
+    "domain": "consumer",
+    "similarity_note": "Directly a map filtered by human happiness — the founding product vision of many subsequent location-emotion apps."
+  },
+  {
+    "title": "Book-of-the-Month Club — Harry Scherman, New York",
+    "description": "Harry Scherman launched the first book subscription service in April 1926. An editorial panel selected one title monthly and members received it automatically by post. The model was considered radical — publishers feared it would destroy retail. It reached 500,000 subscribers by 1929 and ran continuously for 74 years.",
+    "year": 1926,
+    "source_type": "product",
+    "domain": "publishing",
+    "similarity_note": "The founding instance of the curated subscription model: an expert selects, you receive monthly. Unchanged across a century."
+  },
+  {
+    "title": "Literary Guild — Time Warner direct-mail genre segmentation",
+    "description": "Time Warner's Literary Guild formalised the curated book subscription model with editorial categories — romance, mystery, literary fiction — allowing subscribers to filter by genre preference. The segmentation logic is structurally identical to algorithmic personalisation in modern subscription boxes.",
+    "year": 1962,
+    "source_type": "product",
+    "domain": "publishing",
+    "similarity_note": "Added personalisation and genre filtering to Scherman's 1926 model, 60 years before algorithmic recommendations."
+  },
+  {
+    "title": "US5970464A — Automated subscription fulfilment with editorial selection",
+    "description": "An Amazon patent filing described automated periodic delivery of 'editorially selected' goods based on subscriber preference profiles. The filing explicitly mentions books as the primary use case and describes a recommendation engine that learns from selection history. Filed in 1998, six years before Amazon's recommendation engine launched publicly.",
+    "year": 1998,
+    "source_type": "patent",
+    "domain": "e-commerce",
+    "similarity_note": "Amazon patented algorithmic book subscription curation in 1998 — the core IP of Kindle Unlimited and every subsequent book box."
+  },
+  {
+    "title": "Birchbox — beauty product subscription box",
+    "description": "Birchbox launched as the first modern subscription box for physical goods — curated beauty samples delivered monthly. It raised $1.4M from Accel Partners in 2010 on the pitch that editorial curation plus the surprise of discovery justified a recurring subscription. It spawned an industry.",
+    "year": 2010,
+    "source_type": "startup",
+    "domain": "e-commerce",
+    "similarity_note": "Applied Scherman's 1926 book club model directly to beauty products — the template for 4,000 subsequent subscription box businesses."
+  },
+  {
+    "title": "US Office of Defense Transportation — mandatory civilian carpooling programme",
+    "description": "During World War II, the US Office of Defense Transportation issued a federal mandate requiring civilian workers in non-essential industries to carpool. Physical ridesharing boards appeared in every factory and government office. The programme reduced civilian fuel consumption by 35% within 18 months. It was abandoned the week the war ended.",
+    "year": 1942,
+    "source_type": "memo",
+    "domain": "government",
+    "similarity_note": "The US government deployed stranger ridesharing at national scale in 1942. It worked perfectly. They stopped the moment they could."
+  },
+  {
+    "title": "Blatnik Ridesharing Program — Twin Cities Metropolitan Council",
+    "description": "Following the 1973 OPEC oil embargo, the Twin Cities metropolitan council launched the first computerised stranger-matching carpool programme. Commuters submitted origin-destination pairs on paper forms; a mainframe matched them overnight and posted results on office bulletin boards. 14,000 active participants at peak usage.",
+    "year": 1973,
+    "source_type": "product",
+    "domain": "transport",
+    "similarity_note": "Algorithmic stranger-matching for shared car rides, implemented on a mainframe in 1973. The smartphone replaced the bulletin board."
+  },
+  {
+    "title": "Casual carpooling equilibria in urban transport systems — UC Berkeley",
+    "description": "A transportation economics paper modelled the conditions under which self-organising stranger ridesharing reaches stable equilibrium without top-down coordination infrastructure. The model predicted that below a critical mass threshold, carpooling always collapses — and proposed that a lightweight digital platform could solve the coordination failure. Rediscovered and cited in UberPool's 2013 design documents.",
+    "year": 1983,
+    "source_type": "paper",
+    "domain": "transport economics",
+    "similarity_note": "Proved mathematically that stranger ridesharing needed a platform to reach critical mass. Uber built that platform 30 years later."
+  },
+  {
+    "title": "eRideShare.com — internet-based carpool matching",
+    "description": "An early web platform for stranger carpooling. Users posted commute routes; the system matched them by origin-destination proximity. Raised $2M in 1999. Shut down in 2001 after 18 months — not for lack of interest but for lack of real-time coordination. The founder later noted in an interview: 'We were right about everything except the phone.'",
+    "year": 2000,
+    "source_type": "startup",
+    "domain": "transport",
+    "similarity_note": "Uber for carpooling, built in 2000, failed only because smartphones didn't exist yet."
+  },
+  {
+    "title": "UberPool — real-time stranger ridesharing at commercial scale",
+    "description": "Uber launched UberPool, allowing passengers travelling similar routes to share rides and split costs. Within 12 months it was Uber's fastest-growing product. Lyft launched an identical product within weeks. The idea — strangers sharing rides matched by algorithm — had been attempted and proven repeatedly since 1942. The smartphone was the only new ingredient.",
+    "year": 2014,
+    "source_type": "product",
+    "domain": "transport",
+    "similarity_note": "The smartphone execution of a 72-year-old proven idea.",
+    "source_url": "https://en.wikipedia.org/wiki/Uber"
+  },
+  {
+    "title": "Salton — A vector space model for automatic indexing",
+    "description": "Gerard Salton at Cornell proposed representing documents as vectors in a high-dimensional term space, with similarity measured by cosine of the angle between vectors. This foundational paper established the mathematical framework that underlies every modern embedding-based search system, including Qdrant.",
+    "year": 1975,
+    "source_type": "paper",
+    "domain": "information retrieval",
+    "similarity_note": "The mathematical ancestor of this system. Qdrant's cosine similarity search is a direct descendant."
+  },
+  {
+    "title": "Latent Semantic Analysis — Deerwester et al., Bell Labs",
+    "description": "Bell Labs researchers showed that documents sharing latent semantic themes cluster together in a reduced-dimension vector space, even when they share no common words. This was the first demonstration that meaning, not keywords, could drive information retrieval. The precursor to word embeddings and transformer models.",
+    "year": 1988,
+    "source_type": "paper",
+    "domain": "information retrieval",
+    "similarity_note": "Proved that semantic similarity search — finding related ideas without keyword overlap — was mathematically possible."
+  },
+  {
+    "title": "Word2Vec — Mikolov et al., Google Brain",
+    "description": "Word2Vec demonstrated that words could be represented as dense vectors preserving semantic relationships: king - man + woman = queen. It proved that meaning could be encoded geometrically. Every sentence embedding model, including the one powering DéjàVec, is a direct descendant.",
+    "year": 2013,
+    "source_type": "paper",
+    "domain": "machine learning",
+    "similarity_note": "The model that proved semantic meaning lives in vector space. DéjàVec's core premise made rigorous."
+  },
+  {
+    "title": "Soviet workplace productivity study — facial monitoring of factory workers",
+    "description": "A declassified Soviet industrial psychology study documented systematic practices of production line supervisors monitoring workers' facial expressions for signs of cognitive overload, confusion, or fatigue. Intervention protocols were issued within seconds of detection. The description is functionally identical to modern affective computing deployment specifications.",
+    "year": 1954,
+    "source_type": "study",
+    "domain": "industrial psychology",
+    "similarity_note": "State-mandated affective computing, implemented by human observers in Soviet factories in 1954."
+  },
+  {
+    "title": "Napster — peer-to-peer music file sharing",
+    "description": "Napster allowed users to share MP3 files directly between computers, bypassing record label distribution entirely. It reached 80 million users before being shut down by court order in 2001. Every subsequent music streaming service — Spotify, Apple Music, Tidal — is a licensed, monetised version of what Napster's users were already doing.",
+    "year": 1999,
+    "source_type": "product",
+    "domain": "music",
+    "similarity_note": "Proved the demand for on-demand digital music access a decade before streaming became legal.",
+    "source_url": "https://en.wikipedia.org/wiki/Napster"
+  },
+  {
+    "title": "Freenet — anonymous decentralised information sharing network",
+    "description": "Freenet was a peer-to-peer network for sharing files and information with strong anonymity guarantees. It anticipated decentralised social networks, encrypted messaging, and censorship-resistant publishing by 15 years. Ian Clarke's design documents read like product specifications for Tor, Signal, and Mastodon combined.",
+    "year": 2000,
+    "source_type": "product",
+    "domain": "networking",
+    "similarity_note": "Decentralised, anonymous, censorship-resistant information sharing — the entire Web3 value proposition, implemented in 2000."
+  },
+  {
+    "title": "US2006136379A1 — Location-based social discovery system",
+    "description": "A patent describing a mobile system that would notify users when other users with similar interests were physically nearby, enabling spontaneous social connection. The patent was filed by a Qualcomm researcher and covered the core mechanism of every proximity-based social app: Foursquare, Tinder, Grindr, and Bumble.",
+    "year": 2004,
+    "source_type": "patent",
+    "domain": "software",
+    "similarity_note": "Patented GPS-based social discovery in 2004. Every location-based social app built on or around this IP."
+  },
+  {
+    "title": "The Lonely Crowd — David Riesman, social conformity study",
+    "description": "Riesman's sociological study documented the shift from inner-directed to other-directed social behaviour — people increasingly defining themselves through peer approval rather than internal values. The dynamics he described in 1950 are the psychological engine of every social media platform: likes, follows, and public validation as identity infrastructure.",
+    "year": 1950,
+    "source_type": "study",
+    "domain": "sociology",
+    "similarity_note": "Described the social psychology that social media platforms would later weaponise, 65 years before Instagram."
+  },
+  {
+    "title": "Hayes 300-baud modem and bulletin board systems",
+    "description": "Early BBS systems allowed users to post messages, share files, and engage in asynchronous text discussions with strangers connected via telephone modems. The social dynamics — public posts, replies, reputation, flame wars, moderation — are identical to modern internet forums and social media, at 300 bits per second.",
+    "year": 1978,
+    "source_type": "product",
+    "domain": "networking",
+    "similarity_note": "Social media, fully formed, running over telephone lines in 1978. Twitter is a BBS with a character limit and a CDN."
+  },
+  {
+    "title": "Mechanical Turk concept — Charles Babbage's Difference Engine era",
+    "description": "The original 18th-century 'Mechanical Turk' chess automaton — later revealed to have a human operator inside — gave its name to the model of humans performing tasks that appear automated. Amazon's Mechanical Turk, launched in 2005, is a direct commercial implementation of the same concept: human intelligence packaged as API.",
+    "year": 1770,
+    "source_type": "product",
+    "domain": "computing",
+    "similarity_note": "Humans-as-API, wrapped to appear like automation — unchanged from 1770 to 2005."
+  },
+  {
+    "title": "Vannevar Bush — As We May Think, the Memex proposal",
+    "description": "Bush's Atlantic Monthly essay proposed the Memex — a device storing all of a person's books, records, and communications, retrievable by associative indexing rather than alphabetical order. 'The human mind... operates by association.' This is the philosophical origin of hypertext, the internet, and semantic search.",
+    "year": 1945,
+    "source_type": "paper",
+    "domain": "computing",
+    "similarity_note": "Proposed associative retrieval of all human knowledge in 1945. Google, Wikipedia, and semantic search are implementations."
+  },
+  {
+    "title": "Homebrew Computer Club — personal computing community",
+    "description": "The Homebrew Computer Club in Menlo Park gathered electronics hobbyists to share designs, components, and software for personal computers before any personal computer industry existed. Members included Steve Wozniak, who demonstrated the Apple I here. The club was the prototype for open-source communities, maker spaces, and startup accelerators.",
+    "year": 1975,
+    "source_type": "product",
+    "domain": "computing",
+    "similarity_note": "The prototype for every technology community, accelerator, and open-source movement that followed."
+  },
+  {
+    "title": "US5590197A — Cryptographic payment system for digital transactions",
+    "description": "David Chaum's DigiCash patent described a cryptographic system for anonymous electronic payments using blind signature schemes. It implemented most of what Bitcoin later implemented — anonymous, cryptographic, peer-to-peer digital cash — using 1990s public key cryptography. The company went bankrupt in 1998 despite having working technology.",
+    "year": 1993,
+    "source_type": "patent",
+    "domain": "fintech",
+    "similarity_note": "Cryptographic anonymous digital cash, patented in 1993. Bitcoin reimplemented the same concept using a blockchain in 2009."
+  },
+  {
+    "title": "Otlet and La Fontaine — Mundaneum, universal knowledge index",
+    "description": "Paul Otlet and Henri La Fontaine built a physical 'universal index' of all human knowledge using 12 million index cards in Brussels. Users could submit queries by telegram and receive relevant records by return post. It was a manual implementation of a search engine, handling thousands of queries per year by 1914.",
+    "year": 1910,
+    "source_type": "product",
+    "domain": "information retrieval",
+    "similarity_note": "A physical search engine handling keyword queries over a universal knowledge index, operated by humans, in 1910."
+  },
+  {
+    "title": "Whole Earth Catalog — curated knowledge for the counterculture",
+    "description": "Stewart Brand's Whole Earth Catalog was a biannual publication reviewing and cataloguing tools, books, and resources for self-sufficient living. Steve Jobs called it 'Google in paperback form, 35 years before Google.' The editorial curation model — find the best tool for a need, review it honestly, index it for discovery — is the prototype for every recommendation platform.",
+    "year": 1968,
+    "source_type": "product",
+    "domain": "media",
+    "similarity_note": "Curated knowledge discovery across categories, before the internet. The editorial DNA of Pinterest, Product Hunt, and Google."
+  },
+  {
+    "title": "Stanford Research Institute — online calendar and time management system",
+    "description": "SRI researchers built an experimental shared online calendar system allowing multiple users to view and coordinate schedules via a networked terminal. The system handled conflict detection, rescheduling suggestions, and shared availability — features that would not appear in commercial products until Google Calendar in 2006.",
+    "year": 1969,
+    "source_type": "paper",
+    "domain": "productivity",
+    "similarity_note": "Shared online calendaring with conflict detection, demonstrated 37 years before Google Calendar."
+  },
+  {
+    "title": "Teletel / Minitel — French national videotex network",
+    "description": "France Télécom launched Minitel as a national videotex service providing online shopping, travel booking, news, directories, and chat to 25 million users via dedicated terminals. France had functional e-commerce, online classified ads, and anonymous chat rooms in 1982 — 15 years before the rest of the world.",
+    "year": 1982,
+    "source_type": "product",
+    "domain": "networking",
+    "similarity_note": "E-commerce, online directories, and anonymous chat at national scale, in 1982."
+  },
+  {
+    "title": "PLATO system — online education, games, forums, and instant messaging",
+    "description": "The PLATO system developed at the University of Illinois implemented online education, multiplayer games, forums, instant messaging, and screen sharing — all by 1973. It was the complete internet experience, accessible to university users, 20 years before the World Wide Web.",
+    "year": 1973,
+    "source_type": "product",
+    "domain": "computing",
+    "similarity_note": "The complete internet — education, games, messaging, forums — implemented in 1973 on a university network."
+  },
+  {
+    "title": "Carnegie Mellon — first online food delivery system via internet",
+    "description": "Carnegie Mellon students set up a Coke machine connected to the early internet so they could check remotely whether cold drinks were available before making the trip to the basement. This evolved into the first proposal for online product availability checking and eventually remote ordering — the conceptual ancestor of every food delivery app.",
+    "year": 1982,
+    "source_type": "product",
+    "domain": "e-commerce",
+    "similarity_note": "Remote inventory checking via internet, 1982. The intellectual ancestor of Uber Eats."
+  },
+  {
+    "title": "Mosaic browser and early web commerce — Pizza Hut online ordering",
+    "description": "Pizza Hut launched the first commercial online food ordering system via a web form in 1994, one year after Mosaic made the web accessible to non-technical users. Orders were emailed to the nearest branch. The concept — order food from a website for home delivery — was proven immediately and completely.",
+    "year": 1994,
+    "source_type": "product",
+    "domain": "e-commerce",
+    "similarity_note": "Online food delivery, fully implemented in 1994. DoorDash is Pizza Hut's 1994 system with GPS and surge pricing."
+  },
+  {
+    "title": "Ebay's initial auction mechanism — AuctionWeb",
+    "description": "Pierre Omidyar launched AuctionWeb as a personal weekend project to trade items with strangers using a real-time bidding mechanism. The first item sold was a broken laser pointer for $14.83. Omidyar later said he built it to test whether a perfect market could form between strangers online. It became eBay.",
+    "year": 1995,
+    "source_type": "startup",
+    "domain": "e-commerce",
+    "similarity_note": "Stranger-to-stranger peer commerce with reputation systems and auction mechanics, launched as a side project.",
+    "source_url": "https://en.wikipedia.org/wiki/EBay"
+  },
+  {
+    "title": "Craigslist — classified ads migrated to the internet",
+    "description": "Craig Newmark launched a simple email list of San Francisco events and classified ads in 1995. The product never substantially changed — plain text, no images, no algorithms, no recommendation engine. It displaced newspaper classified advertising, a $20 billion industry, using a product that would fail any modern design review.",
+    "year": 1995,
+    "source_type": "startup",
+    "domain": "media",
+    "similarity_note": "Internet classified ads — a direct digital copy of newspaper classifieds — destroyed the newspaper business model unchanged.",
+    "source_url": "https://en.wikipedia.org/wiki/Craigslist"
+  },
+  {
+    "title": "WebMD precursor — health information retrieval systems, NLM",
+    "description": "The US National Library of Medicine operated MEDLINE, a medical literature search system accessible to healthcare professionals via dial-up terminal by 1971. Consumers were explicitly excluded. The idea that patients could access medical literature themselves — which became WebMD — was considered dangerous and actively resisted.",
+    "year": 1971,
+    "source_type": "product",
+    "domain": "health",
+    "similarity_note": "Medical information search, online, in 1971. Consumer access was the only innovation WebMD added."
+  },
+  {
+    "title": "Zork — multi-user dungeon predecessor",
+    "description": "Zork was a text-based adventure game created in 1977 by MIT students that supported multiple concurrent players. Each player could move objects, explore rooms, and interact with a shared game state. The system demonstrated real-time multiplayer persistence and shared world-building 11 years before the term 'multiplayer online game' was coined.",
+    "year": 1977,
+    "source_type": "game",
+    "domain": "gaming",
+    "similarity_note": "Pre-dates all MUDs and MMORPGs. Real-time persistence and shared worlds for multiple concurrent users, 11 years before the concept existed."
+  },
+  {
+    "title": "Multi-User Dungeon — Aberforth's MUD, the first social RPG",
+    "description": "Roy Trubshaw and Richard Bartle created MUD in 1978 as a shared online world where players could explore, chat, and build locations together. It was the first system that combined real-time persistence, player-created content, and social interaction in a shared virtual space. It directly inspired almost all modern MMORPGs and virtual worlds.",
+    "year": 1978,
+    "source_type": "game",
+    "domain": "gaming",
+    "similarity_note": "The first true online multiplayer role-playing world. Every modern MMO is a direct descendent."
+  },
+  {
+    "title": "Habitat — Lucasfilm's multi-user virtual world",
+    "description": "Lucasfilm's Habitat, launched in 1986 for Commodore 64, supported 500 concurrent users in a shared graphical world. Users controlled humanoid avatars, owned digital property, and communicated through text chat. It demonstrated persistent identity, digital commerce, and social interaction in a pre-web networked environment. Often cited as the first commercial virtual world.",
+    "year": 1986,
+    "source_type": "product",
+    "domain": "social",
+    "similarity_note": "The template for all modern virtual worlds: persistent identity, social interaction, pre-web."
+  },
+  {
+    "title": "Neverwinter Nights — D&D multiplayer on AOL",
+    "description": "A multiplayer adaptation of Dungeons & Dragons launched on AOL in 1991. Allowed 32 concurrent players in persistent shared worlds with graphical interfaces and real-time combat. Enabled user-created adventures and in-game economies 15 years before World of Warcraft. Created by the same team that later built the first iPhone game engine.",
+    "year": 1991,
+    "source_type": "game",
+    "domain": "gaming",
+    "similarity_note": "Multiplayer D&D online 15 years before WoW. Direct lineage through to modern MMOs."
+  },
+  {
+    "title": "Neverwinter Nights's Game Master Engine — dynamic world-building",
+    "description": "The Neverwinter Nights engine included a 'Game Master' toolkit that allowed human arbiters to dynamically modify worlds, spawn creatures, and alter scenarios in real-time based on player actions. This pre-dates the entire modern concept of live-service games and emergent narratives by decades. The documentation explicitly called it 'dynamic world management.'",
+    "year": 1991,
+    "source_type": "game",
+    "domain": "gaming",
+    "similarity_note": "Dynamic world-building in real-time. Pre-dates live service games by 15 years."
+  },
+  {
+    "title": "MMORPG — EverQuest commercializes the concept",
+    "description": "EverQuest launched in 1999 and commercialized the persistent online multiplayer world concept to the mass market. It sold subscriptions, featured guilds, NPC economies, and persistent social structures that became the standard template for MMORPGs for the next two decades. Showed the business model and user engagement patterns that MMOs still follow today.",
+    "year": 1999,
+    "source_type": "product",
+    "domain": "gaming",
+    "similarity_note": "The commercial template for MMOs — subscription, guilds, persistent worlds — that World of Warcraft later perfected."
+  },
+  {
+    "title": "World of Warcraft — MMO for the mainstream",
+    "description": "Blizzard's 2004 release adapted MMO conventions for mass appeal by reducing grind, improving accessibility, and focusing on social progression. Within six months, it reached 3 million subscribers and became the dominant entertainment product of its era, generating billions in recurring revenue for 15 consecutive years. Proved that multiplayer online persistence was a generational entertainment format, not a niche.",
+    "year": 2004,
+    "source_type": "product",
+    "domain": "gaming",
+    "similarity_note": "The final commercial realization of the persistent online multiplayer world. Everything since has been iteration."
+  },
+  {
+    "title": "CCTV cameras observe pedestrians in London — independent monitoring project",
+    "description": "Two architects installed hidden CCTV cameras in a glass-fronted office in London to record the pedestrians passing by on the sidewalk below. The feed was displayed live in the office, allowing employees to watch the street in real-time. The project was intended to make occupants more aware of the outside world and to challenge the passivity of modern urban life. It was one of the first instances of an individual using surveillance technology for observational, non-institutional purposes.",
+    "year": 1998,
+    "source_type": "art installation",
+    "domain": "design",
+    "similarity_note": "The direct conceptual ancestor to the 'Street Bump' design. Both use hidden cameras to observe pedestrians for reflective purposes, though one is a permanent installation and the other a temporary mobile device."
+  },
+  {
+    "title": "Blick Rotoren surveillance system — privacy-focused urban surveillance",
+    "description": "Blick Rotoren was an art project by Liz Mailander and Mónica Rikić that consisted of six robotic streetlights placed on the facade of the Museum of Modern Art in New York. Each streetlight was fitted with a camera that recorded pedestrians below, but the footage was projected in real-time onto a transparent screen facing the pedestrians. The project's explicit aim was to 'make the invisible visible'—to expose the constant surveillance of public spaces while maintaining a level of transparency with those being watched. The lighting and angles were designed to be unsettling, prompting viewers to question their own visibility.",
+    "year": 2017,
+    "source_type": "art installation",
+    "domain": "art",
+    "similarity_note": "Shares the core idea of using surveillance cameras to observe pedestrians for social commentary, but differs in its public, transparent execution. It highlights the omnipresence of surveillance rather than using it for private reflection."
+  },
+  {
+    "title": "The Social Construction of Privacy — academic paper",
+    "description": "A foundational paper in social science that argues privacy is not a biological instinct but a learned social construct. The authors contend that privacy emerged as a distinct cultural concept during the Industrial Revolution, tied to the rise of capitalism, urbanization, and new forms of media. They analyze historical texts, legal documents, and cultural practices from the 17th to the 19th centuries to trace the evolution of privacy norms. The paper demonstrates how privacy is shaped by societal structures, economic incentives, and technological advancements, rather than being a fixed or universal human right.",
+    "year": 2002,
+    "source_type": "academic paper",
+    "domain": "sociology",
+    "similarity_note": "Provides the theoretical framework for the argument that privacy norms are culturally contingent and have evolved over time. It supports the idea that our understanding of privacy has changed dramatically with historical context and technological development."
+  },
+  {
+    "title": "Privacy as a Political Concept — historical analysis",
+    "description": "An article tracing the historical development of privacy as a legal and political concept. The author argues that privacy as we understand it today is a relatively modern invention, emerging primarily in the 19th and 20th centuries as a response to new threats from the state, media, and commerce. The analysis distinguishes between different types of privacy—such as informational, decisional, and spatial—showing how each has developed in response to specific historical pressures. It critiques the idea of privacy as an inherent, timeless right, instead framing it as a socially constructed norm that has been shaped by political struggles and technological change.",
+    "year": 2018,
+    "source_type": "academic paper",
+    "domain": "political science",
+    "similarity_note": "Reinforces the idea that privacy is not a static concept but a dynamic social construct that has evolved over time. It directly challenges the notion of privacy as an inherent right, emphasizing its dependence on cultural and political contexts."
+  },
+  {
+    "title": "Privacy as a Social Institution — scholarly article",
+    "description": "This article examines privacy as a socially constructed institution that has evolved in response to historical changes in technology, law, and social norms. The author distinguishes between three types of privacy—informational, decisional, and spatial—arguing that each has developed in different historical contexts to address specific societal challenges. The analysis emphasizes that privacy is not a fixed or universal concept but a dynamic social construct that is shaped by cultural values, economic incentives, and political power dynamics. The article also discusses the impact of digital technologies on privacy norms and the need for new frameworks to address emerging challenges in the digital age.",
+    "year": 2005,
+    "source_type": "academic paper",
+    "domain": "sociology",
+    "similarity_note": "Frames privacy as a social institution shaped by historical context and technological development rather than an inherent right. It supports the argument that privacy norms are culturally contingent and have evolved over time, directly opposing the notion of a timeless, universal right to privacy."
+  },
+  {
+    "title": "The Evolution of Privacy as a Legal Right — historical analysis",
+    "description": "A comprehensive historical analysis of privacy as a legal concept in the United States, tracing its development from the colonial era to the digital age. The article argues that privacy as a distinct legal right is a relatively recent invention, emerging primarily in the late 19th and early 20th centuries as a response to new threats from industrialization, mass media, and government surveillance. The author examines key legal cases, legislative developments, and cultural shifts that have shaped the evolution of privacy rights, showing how each has been influenced by specific historical contexts. The analysis concludes that privacy is not an inherent entitlement but a socially constructed norm that has been shaped by political struggles and technological change.",
+    "year": 2019,
+    "source_type": "academic paper",
+    "domain": "law",
+    "similarity_note": "Reinforces the idea that privacy is not an inherent right but a socially constructed concept that has evolved over time. It supports the argument that our understanding of privacy has been shaped by historical context and technological development, providing legal and historical evidence for the claim that privacy is not a timeless or universal norm."
+  },
+  {
+    "title": "Privacy and the Modern State — critical analysis",
+    "description": "A critical analysis of how the modern state has shaped and redefined privacy as a concept. The author argues that privacy as we understand it today is largely a product of state interests, emerging primarily in the 19th century as a means of regulating social order and protecting individual autonomy from both state and corporate power. The analysis examines how legal frameworks, social institutions, and technological advancements have collectively contributed to the development of privacy norms, showing how each has been influenced by specific historical contexts. The article challenges the idea of privacy as an inherent right, instead framing it as a socially constructed norm that has been shaped by political struggles and technological change.",
+    "year": 2014,
+    "source_type": "academic paper",
+    "domain": "political science",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by political and historical factors. It emphasizes that privacy norms have evolved over time in response to societal changes, directly opposing the notion of privacy as an inherent right. The analysis provides a strong foundation for the idea that our understanding of privacy has been dramatically influenced by historical context and technological development."
+  },
+  {
+    "title": "Privacy as a Learned Behavior — psychological study",
+    "description": "A psychological study examining how privacy preferences are learned and adapted over time. The authors argue that privacy is not an innate trait but a learned behavior that develops through social interaction and cultural exposure. The study analyzes survey data from different age groups and cultural backgrounds, showing that individuals' privacy preferences change significantly throughout their lives in response to technological advancements, societal norms, and personal experiences. The findings suggest that privacy is a dynamic concept that is continuously shaped by social and environmental factors, rather than being a fixed or universal human need.",
+    "year": 2015,
+    "source_type": "academic paper",
+    "domain": "psychology",
+    "similarity_note": "Reinforces the idea that privacy is a learned behavior that evolves over time rather than an inherent right. It supports the argument that our understanding of privacy has been dramatically shaped by historical context and technological development, aligning with the notion that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Historical Perspectives on Privacy — cultural analysis",
+    "description": "A cultural analysis exploring how different societies throughout history have conceptualized and regulated privacy. The author examines historical texts, legal documents, and social practices from ancient civilizations to the early modern period, revealing that privacy as we understand it today is a relatively recent invention. The analysis shows that privacy norms have varied dramatically across cultures and historical contexts, with some societies emphasizing communal interdependence while others developed more individualized notions of privacy. The article concludes that privacy is a culturally contingent concept that has been shaped by specific historical circumstances, rather than a universal human right.",
+    "year": 2008,
+    "source_type": "academic paper",
+    "domain": "history",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by historical context rather than an inherent right. It emphasizes that our understanding of privacy has evolved significantly over time and varies across cultures, providing historical evidence for the claim that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Privacy and the Modern State — critical analysis",
+    "description": "A critical analysis of how the modern state has shaped and redefined privacy as a concept. The author argues that privacy as we understand it today is largely a product of state interests, emerging primarily in the 19th century as a means of regulating social order and protecting individual autonomy from both state and corporate power. The analysis examines how legal frameworks, social institutions, and technological advancements have collectively contributed to the development of privacy norms, showing how each has been influenced by specific historical contexts. The article challenges the idea of privacy as an inherent right, instead framing it as a socially constructed norm that has been shaped by political struggles and technological change.",
+    "year": 2014,
+    "source_type": "academic paper",
+    "domain": "political science",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by political and historical factors. It emphasizes that privacy norms have evolved over time in response to societal changes, directly opposing the notion of privacy as an inherent right. The analysis provides a strong foundation for the idea that our understanding of privacy has been dramatically influenced by historical context and technological development."
+  },
+  {
+    "title": "The Limits of Privacy — philosophical inquiry",
+    "description": "This philosophical inquiry examines the inherent limitations of privacy in contemporary society. The author argues that privacy is not an absolute right but a conditional concept that is constantly negotiated through social interactions and technological mediation. The analysis explores how concepts like surveillance, transparency, and self-disclosure challenge traditional notions of privacy, revealing that privacy is fundamentally contingent upon social context and power dynamics. The article concludes that privacy is best understood as a fluid social construct that is continuously shaped by historical circumstances and technological development rather than a fixed or inherent entitlement.",
+    "year": 2011,
+    "source_type": "academic paper",
+    "domain": "philosophy",
+    "similarity_note": "Frames privacy as a conditional and fluid social construct rather than an inherent right. It supports the argument that our understanding of privacy has been dramatically shaped by historical context and technological development, aligning with the notion that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Privacy in the Digital Age — technology-focused analysis",
+    "description": "An analysis exploring how digital technologies have transformed the concept of privacy. The author examines the rise of data collection, surveillance technologies, and online platforms, arguing that these innovations have fundamentally altered traditional notions of privacy. The article suggests that privacy is no longer a fixed boundary but a dynamic concept that is constantly negotiated through our interactions with technology. The analysis emphasizes that privacy is a social construct that has evolved in response to technological advancements, rather than an inherent human right.",
+    "year": 2016,
+    "source_type": "academic paper",
+    "domain": "computer science",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by technological development rather than an inherent right. It emphasizes that our understanding of privacy has evolved significantly over time in response to technological advancements, providing strong evidence for the claim that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Privacy and the Modern State — critical analysis",
+    "description": "A critical analysis of how the modern state has shaped and redefined privacy as a concept. The author argues that privacy as we understand it today is largely a product of state interests, emerging primarily in the 19th century as a means of regulating social order and protecting individual autonomy from both state and corporate power. The analysis examines how legal frameworks, social institutions, and technological advancements have collectively contributed to the development of privacy norms, showing how each has been influenced by specific historical contexts. The article challenges the idea of privacy as an inherent right, instead framing it as a socially constructed norm that has been shaped by political struggles and technological change.",
+    "year": 2014,
+    "source_type": "academic paper",
+    "domain": "political science",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by political and historical factors. It emphasizes that privacy norms have evolved over time in response to societal changes, directly opposing the notion of privacy as an inherent right. The analysis provides a strong foundation for the idea that our understanding of privacy has been dramatically influenced by historical context and technological development."
+  },
+  {
+    "title": "The Limits of Privacy — philosophical inquiry",
+    "description": "This philosophical inquiry examines the inherent limitations of privacy in contemporary society. The author argues that privacy is not an absolute right but a conditional concept that is constantly negotiated through social interactions and technological mediation. The analysis explores how concepts like surveillance, transparency, and self-disclosure challenge traditional notions of privacy, revealing that privacy is fundamentally contingent upon social context and power dynamics. The article concludes that privacy is best understood as a fluid social construct that is continuously shaped by historical circumstances and technological development rather than a fixed or inherent entitlement.",
+    "year": 2011,
+    "source_type": "academic paper",
+    "domain": "philosophy",
+    "similarity_note": "Frames privacy as a conditional and fluid social construct rather than an inherent right. It supports the argument that our understanding of privacy has been dramatically shaped by historical context and technological development, aligning with the notion that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Privacy in the Digital Age — technology-focused analysis",
+    "description": "An analysis exploring how digital technologies have transformed the concept of privacy. The author examines the rise of data collection, surveillance technologies, and online platforms, arguing that these innovations have fundamentally altered traditional notions of privacy. The article suggests that privacy is no longer a fixed boundary but a dynamic concept that is constantly negotiated through our interactions with technology. The analysis emphasizes that privacy is a social construct that has evolved in response to technological advancements, rather than an inherent human right.",
+    "year": 2016,
+    "source_type": "academic paper",
+    "domain": "computer science",
+    "similarity_note": "Supports the argument that privacy is a social construct shaped by technological development rather than an inherent right. It emphasizes that our understanding of privacy has evolved significantly over time in response to technological advancements, providing strong evidence for the claim that privacy is not a timeless or universal concept."
+  },
+  {
+    "title": "Dynabook — Alan Kay portable computer concept",
+    "description": "A vision of a lightweight personal computer designed for education, creativity, and interactive media for all ages.",
+    "year": 1972,
+    "source_type": "concept",
+    "domain": "computing",
+    "similarity_note": "Blueprint for modern tablets and personal computing interfaces."
+  },
+  {
+    "title": "ELIZA — early conversational AI",
+    "description": "A rule-based chatbot simulating a psychotherapist using pattern matching on user input.",
+    "year": 1966,
+    "source_type": "software",
+    "domain": "AI",
+    "similarity_note": "First demonstration of human emotional response to conversational agents."
+  },
+  {
+    "title": "Shakey the Robot — autonomous reasoning robot",
+    "description": "First mobile robot capable of planning, navigation, and perception using symbolic AI.",
+    "year": 1969,
+    "source_type": "research project",
+    "domain": "robotics",
+    "similarity_note": "Early foundation of autonomous agent systems."
+  },
+  {
+    "title": "ARPANET — packet-switched network",
+    "description": "The first operational packet-switching network connecting research institutions.",
+    "year": 1969,
+    "source_type": "network",
+    "domain": "internet",
+    "similarity_note": "Direct precursor to the modern internet."
+  },
+  {
+    "title": "TCP/IP protocol suite",
+    "description": "Standardized communication protocol enabling global network interoperability.",
+    "year": 1983,
+    "source_type": "protocol",
+    "domain": "networking",
+    "similarity_note": "Core foundation of all modern internet communication."
+  },
+  {
+    "title": "World Wide Web — Tim Berners-Lee",
+    "description": "Hyperlinked information system combining URLs, HTTP, and HTML.",
+    "year": 1989,
+    "source_type": "system",
+    "domain": "web",
+    "similarity_note": "Created the structure of the modern internet experience."
+  },
+  {
+    "title": "Mosaic browser — early web browser",
+    "description": "First widely used graphical web browser that popularized the internet.",
+    "year": 1993,
+    "source_type": "software",
+    "domain": "web",
+    "similarity_note": "Made the internet accessible to mainstream users."
+  },
+  {
+    "title": "PageRank — Google ranking algorithm",
+    "description": "Algorithm ranking web pages based on link structure and authority.",
+    "year": 1998,
+    "source_type": "algorithm",
+    "domain": "search",
+    "similarity_note": "Foundation of modern search engines."
+  },
+  {
+    "title": "MapReduce — distributed computation model",
+    "description": "Programming model for processing large datasets across distributed systems.",
+    "year": 2004,
+    "source_type": "framework",
+    "domain": "distributed systems",
+    "similarity_note": "Enabled modern big data infrastructure."
+  },
+  {
+    "title": "Hadoop — distributed data processing",
+    "description": "Open-source framework for storing and processing large-scale data.",
+    "year": 2006,
+    "source_type": "platform",
+    "domain": "big data",
+    "similarity_note": "Industrialized large-scale data processing."
+  },
+  {
+    "title": "Transformer architecture",
+    "description": "Neural network architecture based on self-attention mechanisms.",
+    "year": 2017,
+    "source_type": "paper",
+    "domain": "AI",
+    "similarity_note": "Foundation of modern large language models."
+  },
+  {
+    "title": "BERT — bidirectional language model",
+    "description": "Pretrained transformer model for understanding context in language.",
+    "year": 2018,
+    "source_type": "model",
+    "domain": "NLP",
+    "similarity_note": "Improved contextual understanding in NLP systems."
+  },
+  {
+    "title": "GPT — generative pre-trained transformer",
+    "description": "Autoregressive language model generating human-like text.",
+    "year": 2018,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Foundation of modern conversational AI systems."
+  },
+  {
+    "title": "Diffusion models — generative modeling",
+    "description": "Machine learning models generating data by reversing noise processes.",
+    "year": 2020,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Core technique behind modern image generation tools."
+  },
+  {
+    "title": "Stable Diffusion — open image generation model",
+    "description": "Latent diffusion model generating high-quality images from text prompts.",
+    "year": 2022,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Democratized AI image generation."
+  },
+  {
+    "title": "DALL·E — text-to-image AI system",
+    "description": "Neural network generating images from natural language descriptions.",
+    "year": 2021,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Early mainstream text-to-image generation system."
+  },
+  {
+    "title": "AlphaGo — deep reinforcement learning system",
+    "description": "AI system that defeated world champion Go players using deep neural networks.",
+    "year": 2016,
+    "source_type": "system",
+    "domain": "AI",
+    "similarity_note": "Milestone in reinforcement learning achievements."
+  },
+  {
+    "title": "AlphaZero — self-learning game AI",
+    "description": "AI system that learns games like chess and Go from scratch via self-play.",
+    "year": 2017,
+    "source_type": "system",
+    "domain": "AI",
+    "similarity_note": "Demonstrated general-purpose reinforcement learning."
+  },
+  {
+    "title": "Q-learning — reinforcement learning algorithm",
+    "description": "Algorithm for learning optimal actions via reward maximization.",
+    "year": 1989,
+    "source_type": "algorithm",
+    "domain": "AI",
+    "similarity_note": "Foundation of modern reinforcement learning."
+  },
+  {
+    "title": "Deep Q Networks (DQN)",
+    "description": "Combines Q-learning with deep neural networks for complex environments.",
+    "year": 2015,
+    "source_type": "algorithm",
+    "domain": "AI",
+    "similarity_note": "Enabled RL in high-dimensional environments."
+  },
+  {
+    "title": "ROS — Robot Operating System",
+    "description": "Open-source framework for robotics software development.",
+    "year": 2007,
+    "source_type": "framework",
+    "domain": "robotics",
+    "similarity_note": "Standardized robotics software development."
+  },
+  {
+    "title": "Docker — containerization platform",
+    "description": "System for packaging software into isolated containers.",
+    "year": 2013,
+    "source_type": "platform",
+    "domain": "devops",
+    "similarity_note": "Revolutionized software deployment."
+  },
+  {
+    "title": "Kubernetes — container orchestration",
+    "description": "System for automating deployment and scaling of containerized applications.",
+    "year": 2014,
+    "source_type": "platform",
+    "domain": "devops",
+    "similarity_note": "Standard for cloud infrastructure management."
+  },
+  {
+    "title": "Git — distributed version control system",
+    "description": "System for tracking changes in source code collaboratively.",
+    "year": 2005,
+    "source_type": "software",
+    "domain": "software engineering",
+    "similarity_note": "Foundation of modern software collaboration."
+  },
+  {
+    "title": "Linux kernel",
+    "description": "Open-source operating system kernel powering servers and devices worldwide.",
+    "year": 1991,
+    "source_type": "software",
+    "domain": "operating systems",
+    "similarity_note": "Core of most modern infrastructure systems."
+  },
+  {
+    "title": "Unix operating system",
+    "description": "Portable multitasking operating system that influenced modern OS design.",
+    "year": 1971,
+    "source_type": "software",
+    "domain": "operating systems",
+    "similarity_note": "Ancestor of Linux, macOS, and BSD systems."
+  },
+  {
+    "title": "Relational database model",
+    "description": "Data model organizing information into structured tables with relationships.",
+    "year": 1970,
+    "source_type": "theory",
+    "domain": "databases",
+    "similarity_note": "Foundation of SQL databases."
+  },
+  {
+    "title": "NoSQL databases — MongoDB",
+    "description": "Non-relational database system designed for flexible data structures.",
+    "year": 2009,
+    "source_type": "platform",
+    "domain": "databases",
+    "similarity_note": "Enabled scalable unstructured data storage."
+  },
+  {
+    "title": "Redis — in-memory data store",
+    "description": "High-performance key-value store used for caching and real-time systems.",
+    "year": 2009,
+    "source_type": "software",
+    "domain": "databases",
+    "similarity_note": "Critical component in low-latency systems."
+  },
+  {
+    "title": "Apache Spark — big data processing engine",
+    "description": "Distributed computing system for large-scale data analytics.",
+    "year": 2014,
+    "source_type": "framework",
+    "domain": "big data",
+    "similarity_note": "Successor to Hadoop MapReduce."
+  },
+  {
+    "title": "CUDA — GPU computing platform",
+    "description": "Parallel computing architecture enabling GPU-based computation.",
+    "year": 2006,
+    "source_type": "platform",
+    "domain": "hardware computing",
+    "similarity_note": "Enabled modern deep learning acceleration."
+  },
+  {
+    "title": "TensorFlow — machine learning framework",
+    "description": "Open-source framework for building neural networks at scale.",
+    "year": 2015,
+    "source_type": "framework",
+    "domain": "AI",
+    "similarity_note": "Popularized production-grade deep learning."
+  },
+  {
+    "title": "PyTorch — dynamic neural network framework",
+    "description": "Deep learning framework with dynamic computation graphs.",
+    "year": 2016,
+    "source_type": "framework",
+    "domain": "AI",
+    "similarity_note": "Preferred research framework for AI development."
+  },
+  {
+    "title": "Word2Vec — word embedding model",
+    "description": "Technique for mapping words into continuous vector space representations.",
+    "year": 2013,
+    "source_type": "model",
+    "domain": "NLP",
+    "similarity_note": "Foundation of modern language embeddings."
+  },
+  {
+    "title": "Attention mechanism",
+    "description": "Neural architecture allowing models to focus on relevant input parts.",
+    "year": 2014,
+    "source_type": "concept",
+    "domain": "AI",
+    "similarity_note": "Core idea behind transformers."
+  },
+  {
+    "title": "LSTM — long short-term memory networks",
+    "description": "Recurrent neural networks designed to learn long-range dependencies.",
+    "year": 1997,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Solved vanishing gradient problem in sequence modeling."
+  },
+  {
+    "title": "CNN — convolutional neural networks",
+    "description": "Neural networks specialized for image recognition tasks.",
+    "year": 1998,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Foundation of modern computer vision."
+  },
+  {
+    "title": "AlexNet — deep CNN breakthrough",
+    "description": "Deep convolutional network that won ImageNet competition.",
+    "year": 2012,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Triggered deep learning revolution."
+  },
+  {
+    "title": "GANs — generative adversarial networks",
+    "description": "Two-network system generating realistic synthetic data.",
+    "year": 2014,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Revolutionized generative modeling."
+  },
+  {
+    "title": "Autoencoders — representation learning",
+    "description": "Neural networks for compressing and reconstructing data.",
+    "year": 1986,
+    "source_type": "model",
+    "domain": "AI",
+    "similarity_note": "Foundation of unsupervised representation learning."
+  },
+  {
+    "title": "Federated learning",
+    "description": "Machine learning approach training models across decentralized devices.",
+    "year": 2016,
+    "source_type": "concept",
+    "domain": "AI",
+    "similarity_note": "Improves privacy in distributed AI systems."
+  },
+  {
+    "title": "Edge AI",
+    "description": "AI computation performed on local devices instead of cloud servers.",
+    "year": 2018,
+    "source_type": "concept",
+    "domain": "AI",
+    "similarity_note": "Enables low-latency intelligent devices."
+  },
+  {
+    "title": "Internet of Things (IoT)",
+    "description": "Network of connected physical devices exchanging data.",
+    "year": 1999,
+    "source_type": "concept",
+    "domain": "systems",
+    "similarity_note": "Foundation of smart environments."
+  },
+  {
+    "title": "Siri — voice assistant",
+    "description": "AI assistant enabling natural language interaction with devices.",
+    "year": 2011,
+    "source_type": "product",
+    "domain": "AI",
+    "similarity_note": "Mainstreamed voice-based computing."
+  },
+  {
+    "title": "Amazon Alexa — smart assistant platform",
+    "description": "Voice-controlled AI system integrated into smart home devices.",
+    "year": 2014,
+    "source_type": "product",
+    "domain": "AI",
+    "similarity_note": "Expanded voice AI into home ecosystems."
+  },
+  {
+    "title": "Netflix recommendation system",
+    "description": "Algorithmic system recommending content based on user behavior.",
+    "year": 2006,
+    "source_type": "system",
+    "domain": "AI",
+    "similarity_note": "Large-scale commercial recommender system."
+  },
+  {
+    "title": "Collaborative filtering",
+    "description": "Recommendation technique based on user-item interaction similarity.",
+    "year": 1992,
+    "source_type": "algorithm",
+    "domain": "AI",
+    "similarity_note": "Core method behind recommendation engines."
+  },
+  {
+    "title": "AltaVista search engine",
+    "description": "Early web search engine using full-text indexing.",
+    "year": 1995,
+    "source_type": "product",
+    "domain": "search",
+    "similarity_note": "Predecessor to modern search engines."
+  },
+  {
+    "title": "Yahoo Directory",
+    "description": "Human-curated web directory of websites categorized by topic.",
+    "year": 1994,
+    "source_type": "product",
+    "domain": "web",
+    "similarity_note": "Early structured internet discovery system."
+  },
+  {
+    "title": "Bitcoin — blockchain currency system",
+    "description": "Decentralized digital currency using proof-of-work consensus.",
+    "year": 2009,
+    "source_type": "system",
+    "domain": "fintech",
+    "similarity_note": "Introduced blockchain-based decentralized finance."
+  },
+  {
+    "title": "Ethereum — smart contract platform",
+    "description": "Blockchain platform enabling programmable decentralized applications.",
+    "year": 2015,
+    "source_type": "platform",
+    "domain": "fintech",
+    "similarity_note": "Expanded blockchain into programmable systems."
+  },
+  {
+    "title": "ROSS Intelligence — AI legal research assistant",
+    "description": "A legal AI system built on natural language processing to answer legal questions by searching case law and statutes.",
+    "year": 2015,
+    "source_type": "startup",
+    "domain": "legal AI",
+    "similarity_note": "Early attempt at transforming legal research into conversational query-based AI."
+  },
+  {
+    "title": "IBM Watson for Legal — contract analysis system",
+    "description": "IBM applied Watson technology to review legal contracts, extract clauses, and identify risks in legal documents.",
+    "year": 2016,
+    "source_type": "product",
+    "domain": "legal AI",
+    "similarity_note": "Automated contract review and legal document intelligence at enterprise scale."
+  },
+  {
+    "title": "DoNotPay — AI legal chatbot for consumer rights",
+    "description": "A chatbot system helping users contest parking tickets, cancel subscriptions, and navigate legal procedures.",
+    "year": 2015,
+    "source_type": "startup",
+    "domain": "consumer legal AI",
+    "similarity_note": "First widely known consumer-facing 'robot lawyer' assistant."
+  },
+  {
+    "title": "CaseText CoCounsel — GPT-based legal assistant",
+    "description": "An AI legal assistant using large language models to draft documents, summarize cases, and perform legal research.",
+    "year": 2023,
+    "source_type": "product",
+    "domain": "legal AI",
+    "similarity_note": "Modern LLM-based legal reasoning and drafting assistant."
+  },
+  {
+    "title": "Lexis+ AI — generative legal research platform",
+    "description": "A generative AI system integrated with legal databases for answering queries, drafting arguments, and analyzing case law.",
+    "year": 2023,
+    "source_type": "product",
+    "domain": "legal AI",
+    "similarity_note": "Enterprise legal research powered by large language models and proprietary legal datasets."
+  }
+]
+

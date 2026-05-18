@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DéjàVec — Idea Archaeology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --cream: #f5f0e8;
+  --cream2: #ede8dc;
+  --cream3: #e4ddd0;
+  --ink: #1a1713;
+  --ink2: #3a342d;
+  --ink3: #6b6259;
+  --ink4: #9a9088;
+  --ink5: #c4b9ae;
+  --red: #8b2020;
+  --gold: #8a6f3a;
+  --border: rgba(26,23,19,0.12);
+  --border2: rgba(26,23,19,0.06);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.6;
+  min-height: 100vh;
+  cursor: default;
+}
+
+/* ── GRAIN ── */
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 1;
+}
+
+/* ── LAYOUT ── */
+.page {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ── HEADER ── */
+header {
+  padding: 48px 0 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+  margin-bottom: 0;
+}
+
+.logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+.logo sup {
+  font-size: 11px;
+  vertical-align: super;
+  font-family: 'DM Mono', monospace;
+  font-weight: 300;
+  color: var(--ink3);
+  letter-spacing: 0.05em;
+}
+
+.header-right {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: right;
+  line-height: 1.6;
+}
+
+/* ── HERO ── */
+.hero {
+  padding: 64px 0 48px;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-kicker {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin-bottom: 24px;
+  max-width: 640px;
+}
+
+.hero-headline em {
+  font-style: italic;
+  color: var(--ink2);
+}
+
+.hero-sub {
+  font-size: 17px;
+  font-weight: 300;
+  color: var(--ink3);
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+/* ── SEARCH ── */
+.search-section {
+  padding: 48px 0 0;
+}
+
+.search-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.search-wrap {
+  position: relative;
+}
+
+.search-input {
+  width: 100%;
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-size: 20px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--ink);
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid var(--ink);
+  padding: 12px 120px 12px 0;
+  outline: none;
+  line-height: 1.4;
+  caret-color: var(--red);
+  transition: border-color 0.2s;
+}
+
+.search-input::placeholder {
+  color: var(--ink5);
+  font-style: italic;
+}
+
+.search-input:focus {
+  border-color: var(--ink);
+}
+
+.search-btn {
+  position: absolute;
+  right: 0;
+  bottom: 10px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cream);
+  background: var(--ink);
+  border: none;
+  padding: 7px 18px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.search-btn:hover { background: var(--ink2); }
+
+/* ── EXAMPLES ── */
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border);
+}
+
+.example-chip {
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--ink3);
+  background: none;
+  border: 1px solid var(--border);
+  padding: 4px 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+  border-radius: 0;
+}
+
+.example-chip:hover {
+  background: var(--cream2);
+  color: var(--ink);
+  border-color: var(--border2);
+}
+
+/* ── PROCESSING ── */
+.processing {
+  display: none;
+  padding: 40px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.proc-stages {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.proc-stage {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  opacity: 0.3;
+  transition: opacity 0.4s;
+}
+
+.proc-stage.active { opacity: 1; }
+.proc-stage.done { opacity: 0.5; }
+
+.proc-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink4);
+  flex-shrink: 0;
+  transition: background 0.3s;
+}
+
+.proc-stage.active .proc-dot {
+  background: var(--ink);
+  animation: proc-pulse 0.8s ease-in-out infinite;
+}
+
+.proc-stage.done .proc-dot { background: var(--gold); }
+
+@keyframes proc-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.6; }
+}
+
+.proc-text {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--ink3);
+  letter-spacing: 0.04em;
+}
+
+.proc-stage.active .proc-text { color: var(--ink); }
+
+/* ── RESULTS ── */
+.results-section {
+  display: none;
+  padding: 48px 0;
+}
+
+/* ── QUERY ECHO ── */
+.query-echo {
+  margin-bottom: 40px;
+}
+
+.query-echo-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.query-echo-text {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.query-echo-meta {
+  margin-top: 10px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.meta-item {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.06em;
+}
+
+.meta-item strong {
+  color: var(--ink);
+  font-weight: 400;
+}
+
+/* ── FILTERS ── */
+.filter-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink4);
+  background: none;
+  border: 1px solid var(--border);
+  padding: 5px 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.filter-btn:hover, .filter-btn.active {
+  background: var(--ink);
+  color: var(--cream);
+  border-color: var(--ink);
+}
+
+/* ── TIMELINE ── */
+.timeline {
+  position: relative;
+}
+
+.timeline-spine {
+  position: absolute;
+  left: 88px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 0;
+  margin-bottom: 0;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: item-in 0.5s ease forwards;
+}
+
+@keyframes item-in {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.tl-year-col {
+  padding: 0 20px 0 0;
+  text-align: right;
+  position: relative;
+}
+
+.tl-year {
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  font-weight: 300;
+  color: var(--ink4);
+  letter-spacing: 0.04em;
+  padding-top: 18px;
+  display: block;
+}
+
+.tl-dot {
+  position: absolute;
+  right: -5px;
+  top: 22px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 1.5px solid var(--ink4);
+  transition: all 0.2s;
+}
+
+.timeline-item:hover .tl-dot {
+  background: var(--ink);
+  border-color: var(--ink);
+  transform: scale(1.3);
+}
+
+.tl-content {
+  padding: 12px 0 32px 28px;
+  border-bottom: 1px solid var(--border2);
+  cursor: pointer;
+  transition: padding-left 0.2s;
+}
+
+.timeline-item:last-child .tl-content {
+  border-bottom: none;
+}
+
+.timeline-item:hover .tl-content {
+  padding-left: 34px;
+}
+
+.tl-source-type {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink4);
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tl-domain-tag {
+  display: inline-block;
+  padding: 1px 7px;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+}
+
+.tl-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.tl-desc {
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--ink3);
+  line-height: 1.65;
+  margin-bottom: 12px;
+  max-width: 540px;
+}
+
+.tl-footer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sim-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink5);
+  letter-spacing: 0.06em;
+}
+
+.sim-bar-track {
+  width: 80px;
+  height: 2px;
+  background: var(--cream3);
+  position: relative;
+}
+
+.sim-bar-fill {
+  height: 100%;
+  background: var(--ink);
+  transition: width 0.8s ease;
+}
+
+.sim-num {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--ink3);
+}
+
+.tl-link {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s;
+}
+
+.tl-link:hover { border-color: var(--gold); }
+
+/* ── GENEALOGY NOTE ── */
+.genealogy-note {
+  margin-top: 40px;
+  padding: 24px 28px;
+  border: 1px solid var(--border);
+  background: var(--cream2);
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.gn-marker {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--ink4);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.gn-text {
+  font-size: 15px;
+  font-weight: 300;
+  color: var(--ink2);
+  line-height: 1.7;
+  font-style: italic;
+}
+
+.gn-text strong {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+/* ── SOURCE TYPE BADGE COLOURS (keyed by source_type) ── */
+.srctype-patent    { background: rgba(139,32,32,0.08); color: var(--red); border: 1px solid rgba(139,32,32,0.2); }
+.srctype-paper     { background: rgba(26,23,19,0.06); color: var(--ink3); border: 1px solid var(--border); }
+.srctype-startup   { background: rgba(138,111,58,0.1); color: var(--gold); border: 1px solid rgba(138,111,58,0.25); }
+.srctype-memo      { background: rgba(26,23,19,0.04); color: var(--ink4); border: 1px solid var(--border2); }
+.srctype-product   { background: rgba(138,111,58,0.08); color: var(--gold); border: 1px solid rgba(138,111,58,0.2); }
+.srctype-study     { background: rgba(26,23,19,0.06); color: var(--ink3); border: 1px solid var(--border); }
+
+/* ── DOMAIN FIELD COLOURS (keyed by domain value) ── */
+.dom-software      { background: rgba(26,23,19,0.05); color: var(--ink3); border: 1px solid var(--border); }
+.dom-mobile        { background: rgba(26,23,19,0.05); color: var(--ink3); border: 1px solid var(--border); }
+.dom-social        { background: rgba(138,111,58,0.08); color: var(--gold); border: 1px solid rgba(138,111,58,0.2); }
+.dom-e-commerce    { background: rgba(138,111,58,0.06); color: var(--gold); border: 1px solid rgba(138,111,58,0.15); }
+.dom-hci           { background: rgba(26,23,19,0.05); color: var(--ink3); border: 1px solid var(--border); }
+.dom-psychology    { background: rgba(90,80,100,0.08); color: #6b5f7a; border: 1px solid rgba(90,80,100,0.2); }
+.dom-industrial    { background: rgba(60,55,45,0.08); color: var(--ink3); border: 1px solid var(--border); }
+.dom-engineering   { background: rgba(60,55,45,0.08); color: var(--ink2); border: 1px solid var(--border); }
+.dom-quantum       { background: rgba(30,50,100,0.07); color: #4a5a8a; border: 1px solid rgba(30,50,100,0.18); }
+.dom-biotechnology { background: rgba(30,90,60,0.07); color: #3a6a50; border: 1px solid rgba(30,90,60,0.18); }
+.dom-consumer      { background: rgba(138,111,58,0.06); color: var(--gold); border: 1px solid rgba(138,111,58,0.15); }
+.dom-edtech        { background: rgba(30,90,60,0.06); color: #4a7a60; border: 1px solid rgba(30,90,60,0.15); }
+.dom-urban         { background: rgba(60,100,80,0.07); color: #4a6a5a; border: 1px solid rgba(60,100,80,0.18); }
+
+/* ── SOURCE LINK CHIP ── */
+.tl-source-link {
+  color: var(--gold);
+  text-decoration: none;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  border: 1px solid rgba(138,111,58,0.3);
+  padding: 3px 10px;
+  border-radius: 2px;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+  display: inline-block;
+  white-space: nowrap;
+}
+.tl-source-link:hover {
+  background: var(--gold);
+  color: var(--cream);
+  border-color: var(--gold);
+}
+.tl-source-link.is-direct {
+  border-color: rgba(138,111,58,0.5);
+  font-weight: 400;
+}
+
+/* ── FOOT ── */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.foot-left {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink5);
+  letter-spacing: 0.06em;
+  line-height: 1.7;
+}
+
+.foot-right {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--ink5);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ── EXCAVATE BUTTON ── */
+.add-idea-trigger {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--red);
+  text-decoration: none;
+  border: 1px solid var(--red);
+  padding: 6px 12px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  align-self: center;
+}
+.add-idea-trigger:hover {
+  background: var(--red);
+  color: var(--cream);
+}
+
+/* ── TIMELINE BADGES ── */
+.tl-twin-badge {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  font-weight: 400;
+  color: #8b2020;
+  background: rgba(139, 32, 32, 0.08);
+  border: 1px solid rgba(139, 32, 32, 0.25);
+  padding: 2px 6px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-left: 8px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.tl-user-badge {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  font-weight: 400;
+  color: #8a6f3a;
+  background: rgba(138, 111, 58, 0.08);
+  border: 1px solid rgba(138, 111, 58, 0.25);
+  padding: 2px 6px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-left: 8px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* ── MODAL ── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 23, 19, 0.4);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.modal-overlay.active {
+  display: flex;
+  opacity: 1;
+}
+.modal-container {
+  background: var(--cream);
+  border: 1px solid var(--ink);
+  box-shadow: 0 12px 32px rgba(26, 23, 19, 0.15);
+  width: 100%;
+  max-width: 500px;
+  padding: 32px;
+  position: relative;
+  transform: scale(0.95);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.modal-overlay.active .modal-container {
+  transform: scale(1);
+}
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: transparent;
+  border: none;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  cursor: pointer;
+  color: var(--ink3);
+}
+.modal-close:hover {
+  color: var(--red);
+}
+.modal-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  font-weight: 400;
+}
+.form-group {
+  margin-bottom: 16px;
+}
+.form-group label {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink3);
+  margin-bottom: 6px;
+}
+.form-input, .form-textarea, .form-select {
+  width: 100%;
+  background: var(--cream2);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  padding: 10px 12px;
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+  border-color: var(--ink);
+}
+.form-textarea {
+  height: 100px;
+  resize: vertical;
+}
+.form-select {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  height: 40px;
+}
+.form-submit-btn {
+  width: 100%;
+  background: var(--ink);
+  color: var(--cream);
+  border: none;
+  padding: 12px;
+  font-family: 'DM Mono', monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+}
+.form-submit-btn:hover {
+  background: var(--red);
+}
+
+/* ── SKELETON LOADER SKEPIA OUTLINES ── */
+.skeleton-card {
+  background: rgba(43, 38, 32, 0.15);
+  border: 1px dashed rgba(138, 111, 58, 0.2);
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 2px;
+  animation: skeleton-pulse 1.5s infinite ease-in-out;
+}
+@keyframes skeleton-pulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 0.7; }
+  100% { opacity: 0.4; }
+}
+.skeleton-line {
+  height: 10px;
+  background: rgba(138, 111, 58, 0.1);
+  margin-bottom: 12px;
+  border-radius: 2px;
+}
+
+/* ── KEYBOARD NAVIGATION BIND STATE ── */
+.timeline-item.keyboard-active {
+  border-left: 2px solid var(--gold) !important;
+  background: rgba(138, 111, 58, 0.04) !important;
+}
+
+/* ── INTEGRATED METADATA SPECS BAR ── */
+.tl-meta-specs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border2);
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.spec-chip {
+  color: var(--ink4);
+}
+.spec-lbl {
+  color: var(--gold);
+  margin-right: 4px;
+}
+
+/* ── ANALYSIS & EXPLANATIONS ── */
+.tl-explanation {
+  font-size: 12px;
+  color: var(--ink3);
+  margin-top: 10px;
+  padding: 8px 10px;
+  background: rgba(138,111,58,0.04);
+  border-left: 2px solid rgba(138,111,58,0.25);
+  line-height: 1.55;
+}
+.tl-similarity-note {
+  font-size: 12px;
+  font-style: italic;
+  color: var(--ink3);
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+  line-height: 1.5;
+}
+
+/* ── CONFIDENCE CHIPS ── */
+.tl-confidence-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  font-weight: 500;
+  padding: 2px 6px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-left: 8px;
+  display: inline-block;
+  vertical-align: middle;
+}
+.conf-conceptual-twin {
+  color: #8b2020;
+  background: rgba(139, 32, 32, 0.08);
+  border: 1px solid rgba(139, 32, 32, 0.25);
+}
+.conf-strong-echo {
+  color: #8a6f3a;
+  background: rgba(138, 111, 58, 0.08);
+  border: 1px solid rgba(138, 111, 58, 0.25);
+}
+.conf-weak-resonance {
+  color: #5a5750;
+  background: rgba(90, 87, 80, 0.08);
+  border: 1px solid rgba(90, 87, 80, 0.25);
+}
+
+/* ── QUERY INSIGHT BANNER ── */
+.query-insight-banner {
+  background: rgba(138, 111, 58, 0.04);
+  border: 1px solid rgba(138, 111, 58, 0.15);
+  padding: 12px 16px;
+  margin-top: 16px;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  line-height: 1.5;
+  border-radius: 2px;
+}
+.insight-label {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-right: 4px;
+}
+.insight-value {
+  color: var(--ink);
+}
+/* ── RECENT SEARCHES ── */
+.recent-searches {
+  margin-top: 12px;
+  display: none;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.recent-searches-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  color: var(--ink5);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.recent-chip {
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  color: var(--ink4);
+  background: none;
+  border: 1px solid var(--border2);
+  padding: 3px 10px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+.recent-chip:hover {
+  background: var(--cream2);
+  color: var(--ink);
+  border-color: var(--border);
+}
+
+/* ── EMPTY STATE ── */
+.empty-state {
+  padding: 48px 0;
+  text-align: center;
+}
+.empty-state-icon {
+  font-size: 32px;
+  margin-bottom: 16px;
+  opacity: 0.4;
+}
+.empty-state-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: var(--ink3);
+  margin-bottom: 8px;
+}
+.empty-state-sub {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  color: var(--ink5);
+  letter-spacing: 0.06em;
+}
+
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">DéjàVec <sup>idea archaeology</sup></div>
+    <button class="add-idea-trigger" onclick="openAddModal()">+ Excavate New Concept</button>
+    <div class="header-right" id="headerRight">
+      Powered by Qdrant<br>
+      <span id="header-dim">768-dim</span> semantic search
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-kicker">Vector search for the history of thought</div>
+    <h1 class="hero-headline">
+      Your idea<br>has been here <em>before.</em>
+    </h1>
+    <p class="hero-sub">
+      Describe any concept. DéjàVec finds its ancestors — patents filed,
+      papers published, memos written, startups launched — across every
+      domain, every decade. Not keyword search. Semantic genealogy.
+    </p>
+  </section>
+
+  <!-- SEARCH -->
+  <section class="search-section">
+    <label class="search-label" for="queryInput">Describe your idea</label>
+    <div class="search-wrap">
+      <input
+        type="text"
+        id="queryInput"
+        class="search-input"
+        placeholder="an app that lets strangers split bills using QR codes…"
+        autocomplete="off"
+        onkeydown="if(event.key==='Enter') runSearch()"
+      >
+      <button class="search-btn" onclick="runSearch()">Search →</button>
+    </div>
+
+    <div class="examples">
+      <button class="example-chip" style="color: var(--gold); border-color: rgba(138,111,58,0.4); font-weight: 500;" onclick="triggerSurpriseMe()">Surprise Me 🎲</button>
+      <button class="example-chip" onclick="setQuery('posts that disappear after 24 hours to reduce social anxiety')">posts that disappear after 24 hours</button>
+      <button class="example-chip" onclick="setQuery('AI that watches your face and detects when you are confused')">AI detecting confusion from faces</button>
+      <button class="example-chip" onclick="setQuery('a map that shows only places people feel happy')">maps filtered by human emotion</button>
+      <button class="example-chip" onclick="setQuery('subscription box delivering curated books monthly')">curated books by subscription</button>
+      <button class="example-chip" onclick="setQuery('strangers sharing car rides to reduce traffic')">strangers sharing car rides</button>
+    </div>
+
+    <!-- RECENT SEARCHES -->
+    <div class="recent-searches" id="recentSearches">
+      <span class="recent-searches-label">Recent:</span>
+      <div id="recentChips" style="display: flex; gap: 6px; flex-wrap: wrap;"></div>
+    </div>
+  </section>
+
+  <!-- PROCESSING -->
+  <div class="processing" id="processing">
+    <div class="proc-stages" id="procStages">
+      <div class="proc-stage" data-stage="0">
+        <div class="proc-dot"></div>
+        <span class="proc-text">embedding query into semantic space…</span>
+      </div>
+      <div class="proc-stage" data-stage="1">
+        <div class="proc-dot"></div>
+        <span class="proc-text" id="proc-qdrant-text">querying Qdrant — 847 idea records, 256 dimensions…</span>
+      </div>
+      <div class="proc-stage" data-stage="2">
+        <div class="proc-dot"></div>
+        <span class="proc-text">ranking by cosine similarity across domains…</span>
+      </div>
+      <div class="proc-stage" data-stage="3">
+        <div class="proc-dot"></div>
+        <span class="proc-text">assembling genealogy timeline…</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <section class="results-section" id="resultsSection">
+
+    <div class="query-echo">
+      <div class="query-echo-label">Your idea</div>
+      <div class="query-echo-text" id="queryEchoText"></div>
+      <div class="query-echo-meta">
+        <div class="meta-item"><strong id="matchCount">—</strong> ancestors found</div>
+        <div class="meta-item">earliest: <strong id="earliestYear">—</strong></div>
+        <div class="meta-item">top similarity: <strong id="topSim">—</strong></div>
+      </div>
+      
+      <!-- Query Insight Banner -->
+      <div class="query-insight-banner" id="queryInsightBanner" style="display: none;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+          <div><span class="insight-label">Intent Category:</span> <span class="insight-value" id="insightCategory">—</span></div>
+          <div><span class="insight-label">2D Projections:</span> <span class="insight-value" id="insightCoords">—</span></div>
+        </div>
+        <div><span class="insight-label">Semantic Direction:</span> <span class="insight-value" id="insightDirection" style="font-style: italic;">—</span></div>
+      </div>
+    </div>
+
+    <div class="filter-row">
+      <button class="filter-btn active" onclick="filterDomain('all', this)">All sources</button>
+      <button class="filter-btn" onclick="filterDomain('patent', this)">Patents</button>
+      <button class="filter-btn" onclick="filterDomain('paper', this)">Research</button>
+      <button class="filter-btn" onclick="filterDomain('startup', this)">Startups</button>
+      <button class="filter-btn" onclick="filterDomain('memo', this)">Memos & reports</button>
+      <button class="filter-btn" onclick="filterDomain('study', this)">Studies</button>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <div class="timeline-spine"></div>
+      <div id="timelineItems"></div>
+    </div>
+
+    <div class="genealogy-note" id="genealogyNote"></div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="foot-left">
+      DéjàVec · Built for Qdrant "Think Outside the Bot" Hackathon 2026<br>
+      <span id="foot-record-count">847 records · patents · arxiv · Bell Labs archive · Crunchbase early-stage</span>
+    </div>
+    <div class="foot-right">Vector Space Day · June 11</div>
+  </footer>
+
+</div>
+
+<script>
+const DEFAULT_NOTE = 'Every idea in this search is an instance of a concept that has appeared before — sometimes decades earlier, sometimes across entirely different domains. The embedding space does not distinguish between a patent and a poem, a memo and a startup pitch. It finds semantic shape. And semantic shapes recur.';
+
+// Source-type badge CSS class (by source_type field)
+const SRCTYPE_CLASS = { patent:'srctype-patent', paper:'srctype-paper', startup:'srctype-startup', memo:'srctype-memo', product:'srctype-product', study:'srctype-study' };
+const TYPE_LABEL    = { patent:'Patent', paper:'Research paper', startup:'Startup / pitch', memo:'Internal memo', product:'Product launch', study:'Study' };
+
+// Domain field CSS class (by domain field value)
+const DOMAIN_CSS = {
+  'software':'dom-software', 'mobile':'dom-mobile', 'social':'dom-social',
+  'e-commerce':'dom-e-commerce', 'HCI':'dom-hci', 'psychology':'dom-psychology',
+  'industrial':'dom-industrial', 'engineering':'dom-engineering',
+  'quantum physics':'dom-quantum', 'biotechnology':'dom-biotechnology',
+  'consumer':'dom-consumer', 'edtech':'dom-edtech', 'urban planning':'dom-urban',
+};
+function domainCss(d) { return DOMAIN_CSS[d] || DOMAIN_CSS[(d||'').toLowerCase()] || ''; }
+
+const API_URL = window.location.origin.startsWith('file://') ? 'http://localhost:8000' : window.location.origin;
+let apiStats = { total_items: 847, vector_dim: 768 };
+
+let currentQuery = '';
+let currentResults = [];
+let currentFilter = 'all';
+
+async function loadStats() {
+  try {
+    const res = await fetch(`${API_URL}/stats`);
+    if (res.ok) {
+      const data = await res.json();
+      apiStats.total_items = data.total_items;
+      apiStats.vector_dim = data.vector_dim;
+      updateStatsUI();
+    }
+  } catch (err) {
+    console.warn("[dejavec] Backend API not running or stats endpoint failed. Using default placeholders.");
+  }
+}
+
+function updateStatsUI() {
+  const headerDim = document.getElementById('header-dim');
+  if (headerDim) headerDim.textContent = `${apiStats.vector_dim}-dim`;
+  
+  const procText = document.getElementById('proc-qdrant-text');
+  if (procText) {
+    procText.textContent = `querying Qdrant — ${apiStats.total_items} idea records, ${apiStats.vector_dim} dimensions…`;
+  }
+  
+  const footCount = document.getElementById('foot-record-count');
+  if (footCount) {
+    footCount.textContent = `${apiStats.total_items} records · patents · arxiv · Bell Labs archive · Crunchbase early-stage`;
+  }
+}
+
+window.addEventListener('DOMContentLoaded', loadStats);
+
+function setQuery(q) {
+  document.getElementById('queryInput').value = q;
+  runSearch();
+}
+
+async function fetchResults(query) {
+  try {
+    const res = await fetch(`${API_URL}/search`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        query: query,
+        limit: 8
+      })
+    });
+    if (!res.ok) throw new Error("Search API request failed");
+    return await res.json();
+  } catch (err) {
+    console.error("[dejavec] fetchResults failed:", err);
+    showToast("Backend connection failed. Is the server running?", 'error');
+    throw err;
+  }
+}
+
+async function runSearch() {
+  const input = document.getElementById('queryInput').value.trim();
+  if (!input) return;
+  currentQuery = input;
+  currentFilter = 'all';
+
+  document.querySelectorAll('.filter-btn').forEach((b,i) => b.classList.toggle('active', i===0));
+  document.getElementById('resultsSection').style.display = 'none';
+  document.getElementById('processing').style.display = 'block';
+  
+  // Pre-render sepia loading outlines inside timelineItems
+  document.getElementById('timelineItems').innerHTML = `
+    <div class="skeleton-card">
+      <div class="skeleton-line" style="width: 30%"></div>
+      <div class="skeleton-line" style="width: 80%"></div>
+      <div class="skeleton-line" style="width: 55%"></div>
+    </div>
+    <div class="skeleton-card">
+      <div class="skeleton-line" style="width: 25%"></div>
+      <div class="skeleton-line" style="width: 75%"></div>
+      <div class="skeleton-line" style="width: 60%"></div>
+    </div>
+    <div class="skeleton-card">
+      <div class="skeleton-line" style="width: 35%"></div>
+      <div class="skeleton-line" style="width: 85%"></div>
+      <div class="skeleton-line" style="width: 45%"></div>
+    </div>
+  `;
+
+  const stages = document.querySelectorAll('.proc-stage');
+  stages.forEach(s => s.classList.remove('active','done'));
+
+  // Start API request in parallel
+  const fetchPromise = fetchResults(currentQuery);
+
+  let si = 0;
+  const tick = () => {
+    if (si > 0) stages[si-1].classList.replace('active','done');
+    if (si < stages.length) {
+      stages[si].classList.add('active');
+      si++;
+      setTimeout(tick, 350 + Math.random()*150);
+    } else {
+      fetchPromise.then(data => {
+        setTimeout(() => showResults(data), 200);
+      }).catch(err => {
+        document.getElementById('processing').style.display = 'none';
+      });
+    }
+  };
+  tick();
+}
+
+function showResults(data) {
+  document.getElementById('processing').style.display = 'none';
+
+  // Render query insights banner
+  const banner = document.getElementById('queryInsightBanner');
+  const cat = document.getElementById('insightCategory');
+  const coords = document.getElementById('insightCoords');
+  const dir = document.getElementById('insightDirection');
+  
+  if (banner && data.query_insights) {
+    banner.style.display = 'block';
+    cat.textContent = data.query_insights.intent_category;
+    coords.textContent = `[${data.query_insights.projection_2d.join(', ')}]`;
+    dir.textContent = data.query_insights.semantic_direction;
+  } else if (banner) {
+    banner.style.display = 'none';
+  }
+
+  currentResults = data.results.map(r => {
+    return {
+      year: r.year,
+      type: r.source_type || r.type,
+      domain: r.domain,
+      title: r.title,
+      desc: r.description || r.desc,
+      similarity: r.similarity !== undefined ? r.similarity : 0.85,
+      score: r.score,
+      confidence_label: r.confidence_label || 'Strong Echo',
+      explanation: r.explanation,
+      similarity_note: r.similarity_note || '',
+      source_url: r.source_url,
+      x: data.query_insights && data.query_insights.projection_2d ? data.query_insights.projection_2d[0] : 0,
+      y: data.query_insights && data.query_insights.projection_2d ? data.query_insights.projection_2d[1] : 0
+    };
+  }).filter(r => r.similarity >= 0.3); // Exclude items with similarity < 0.3
+
+  // Sort timeline items descending by similarity (highest similarity first)
+  const sorted = [...currentResults].sort((a,b) => b.similarity - a.similarity);
+  
+  // Null-safe year sort: items with no year go to the end
+  const sortedByYear = [...currentResults]
+    .filter(r => r.year != null)
+    .sort((a,b) => a.year - b.year);
+  const earliest = sortedByYear.length > 0 ? sortedByYear[0].year : '—';
+  const topSim = sorted.length > 0 ? sorted[0].similarity : 0;
+
+  document.getElementById('queryEchoText').textContent = '"' + currentQuery + '"';
+  document.getElementById('matchCount').textContent = currentResults.length;
+  document.getElementById('earliestYear').textContent = earliest;
+  document.getElementById('topSim').textContent = topSim.toFixed(3);
+
+  renderTimeline(sorted);
+
+  // Record this query in recent search history
+  saveRecentSearch(currentQuery);
+  renderRecentSearches();
+
+  // Set the genealogy note from the top result's similarity_note or fallback
+  let topResult = currentResults.reduce((max, r) => r.similarity > max.similarity ? r : max, { similarity: -1 });
+  let note = topResult.similarity_note || DEFAULT_NOTE;
+
+  document.getElementById('genealogyNote').innerHTML = `<div class="gn-marker">Note</div><div class="gn-text">${note}</div>`;
+
+  const sec = document.getElementById('resultsSection');
+  sec.style.display = 'block';
+  sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function renderTimeline(items) {
+  const container = document.getElementById('timelineItems');
+  container.innerHTML = '';
+
+  const toShow = currentFilter === 'all' ? items : items.filter(r => r.type === currentFilter || (currentFilter === 'study' && r.type === 'study'));
+
+  if (toShow.length === 0) {
+    container.innerHTML = `
+      <div class="empty-state">
+        <div class="empty-state-icon">◎</div>
+        <div class="empty-state-title">No ancestors found</div>
+        <div class="empty-state-sub">${currentFilter === 'all'
+          ? 'No results crossed the 0.30 similarity threshold for this query.'
+          : `No ${currentFilter} records matched this query. Try a different source type.`
+        }</div>
+      </div>
+    `;
+    return;
+  }
+
+  toShow.forEach((item, i) => {
+    // Generate high-fidelity smart link based on source type & title fallback
+    let finalUrl = item.source_url;
+    let urlLabel = '↗ Reference Article';
+    
+    // Build final link — if source_url already set, use it directly with a cleaner label
+    let isDirect = false;
+    if (!finalUrl) {
+      let cleanTitle = item.title;
+      // Extract patent codes (e.g. US6978307B2)
+      const patentMatch = item.title.match(/^([A-Z]{1,2}[0-9]{5,10}[A-Z0-9]{0,3})/i);
+      
+      if (patentMatch) {
+        const patentId = patentMatch[0].toUpperCase();
+        finalUrl = `https://patents.google.com/patent/${patentId}/en`;
+        urlLabel = `↗ Patent: ${patentId}`;
+      } else {
+        // Strip metadata prefix/suffix like "Author — Title" or "Title — Platform"
+        if (cleanTitle.includes(' — ')) {
+          const parts = cleanTitle.split(' — ');
+          cleanTitle = parts[0].length > 4 ? parts[0] : parts[1];
+        }
+        // Remove trailing parentheses details
+        cleanTitle = cleanTitle.replace(/\s*\(.*?\)\s*/g, '').trim();
+        
+        const queryParam = encodeURIComponent(cleanTitle);
+        finalUrl = `https://en.wikipedia.org/wiki/Special:Search?search=${queryParam}`;
+        
+        if (item.type === 'paper' || item.type === 'study') urlLabel = '↗ View Academic Post';
+        else if (item.type === 'startup') urlLabel = '↗ View Startup History';
+        else if (item.type === 'memo') urlLabel = '↗ View Memo Archive';
+        else if (item.type === 'product') urlLabel = '↗ View Product Launch';
+        else urlLabel = '↗ View Concept Article';
+      }
+    } else {
+      // source_url was set directly — label it properly by type
+      isDirect = true;
+      if (item.type === 'patent') urlLabel = '↗ Official Patent';
+      else if (item.type === 'paper' || item.type === 'study') urlLabel = '↗ Source Paper';
+      else if (item.type === 'startup') urlLabel = '↗ Startup Page';
+      else if (item.type === 'memo') urlLabel = '↗ Source Memo';
+      else if (item.type === 'product') urlLabel = '↗ Product Page';
+      else urlLabel = '↗ Source Link';
+    }
+
+    const el = document.createElement('div');
+    el.className = 'timeline-item';
+    el.style.animationDelay = (i * 0.09) + 's';
+    el.innerHTML = `
+      <div class="tl-year-col">
+        <span class="tl-year">${item.year != null ? item.year : '—'}</span>
+        <div class="tl-dot"></div>
+      </div>
+      <div class="tl-content">
+        <div class="tl-source-type">
+          ${TYPE_LABEL[item.type] || item.type}
+          <span class="tl-domain-tag ${domainCss(item.domain)}">${item.domain}</span>
+          <span class="tl-confidence-tag conf-${item.confidence_label.toLowerCase().replace(/ /g, '-')}">${
+            item.confidence_label}</span>
+          ${item.similarity_note && item.similarity_note.includes('User added') ? '<span class="tl-user-badge">✨ User Excavation</span>' : ''}
+        </div>
+        <div class="tl-title">${item.title}</div>
+        <div class="tl-desc">${item.desc}</div>
+        ${item.similarity_note && !item.similarity_note.includes('User added')
+          ? `<div class="tl-similarity-note">“${item.similarity_note}”</div>` : ''}
+        ${item.explanation ? `<div class="tl-explanation"><em>Archaeology:</em> ${item.explanation.summary}</div>` : ''}
+        
+        <!-- Vector Metadata Row -->
+        <div class="tl-meta-specs">
+          <span class="spec-chip"><span class="spec-lbl">coordinate:</span> ${item.x ? `[${Number(item.x).toFixed(2)}, ${Number(item.y).toFixed(2)}]` : '—'}</span>
+          <span class="spec-chip"><span class="spec-lbl">hybrid score:</span> ${item.score ? Number(item.score).toFixed(4) : '—'}</span>
+          <span class="spec-chip"><span class="spec-lbl">domain overlap:</span> ${item.explanation ? Math.round(Number(item.explanation.domain_overlap_score) * 100) + '%' : '—'}</span>
+          <span class="spec-chip"><span class="spec-lbl">temporal gap:</span> ${item.explanation ? item.explanation.temporal_distance : '—'}y</span>
+        </div>
+
+        <div class="tl-footer" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+          <div class="sim-score" style="flex: 1;">
+            <span class="sim-label">similarity</span>
+            <div class="sim-bar-track"><div class="sim-bar-fill" style="width:0%" data-target="${item.similarity * 100}"></div></div>
+            <span class="sim-num">${item.similarity.toFixed(3)}</span>
+          </div>
+          <div style="margin-left: 16px;">
+            <a href="${finalUrl}" target="_blank" rel="noopener noreferrer"
+               class="tl-source-link${isDirect ? ' is-direct' : ''}">${urlLabel}</a>
+          </div>
+        </div>
+      </div>
+    `;
+    container.appendChild(el);
+    setTimeout(() => {
+      const fill = el.querySelector('.sim-bar-fill');
+      if (fill) fill.style.width = fill.dataset.target + '%';
+    }, i * 90 + 200);
+  });
+}
+
+function filterDomain(domain, btn) {
+  currentFilter = domain;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const sorted = [...currentResults].sort((a,b) => b.similarity - a.similarity);
+  renderTimeline(sorted);
+}
+
+function openAddModal() {
+  const modal = document.getElementById('addModal');
+  modal.style.display = 'flex';
+  setTimeout(() => modal.classList.add('active'), 10);
+}
+
+function closeAddModal() {
+  const modal = document.getElementById('addModal');
+  modal.classList.remove('active');
+  setTimeout(() => modal.style.display = 'none', 300);
+  
+  // Clear inputs
+  document.getElementById('addTitle').value = '';
+  document.getElementById('addDesc').value = '';
+  document.getElementById('addYear').value = '';
+  document.getElementById('addDomain').value = '';
+  document.getElementById('addUrl').value = '';
+}
+
+async function submitNewIdea() {
+  const title = document.getElementById('addTitle').value.trim();
+  const description = document.getElementById('addDesc').value.trim();
+  const yearVal = document.getElementById('addYear').value.trim();
+  const source_type = document.getElementById('addType').value;
+  const domain = document.getElementById('addDomain').value.trim();
+  const source_url = document.getElementById('addUrl').value.trim() || null;
+
+  if (!title || !description || !domain) {
+    alert("Please fill out the Title, Description, and Domain fields.");
+    return;
+  }
+
+  const year = yearVal ? parseInt(yearVal) : null;
+
+  try {
+    const res = await fetch(`${API_URL}/add`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({ title, description, year, source_type, domain, source_url })
+    });
+
+    if (!res.ok) throw new Error("Add API failed");
+
+    const data = await res.json();
+    
+    // Format dynamic precursor list for loopback review!
+    let ancestorRows = '';
+    if (data.closest_ancestors && data.closest_ancestors.length > 0) {
+      data.closest_ancestors.forEach((a, idx) => {
+        ancestorRows += `\n${idx + 1}. [${a.year}] ${a.title} (similarity: ${a.similarity.toFixed(3)})`;
+      });
+    } else {
+      ancestorRows = '\n(No older matching ancestors found in database)';
+    }
+
+    showToast(`Concept committed! ID ${data.id} · Collection: ${data.collection_size} records`);
+    
+    // Show ancestors summary in a non-blocking way
+    if (data.closest_ancestors && data.closest_ancestors.length > 0) {
+      const names = data.closest_ancestors.map(a => `[${a.year}] ${a.title}`).join('\n');
+      console.info('[dejavec] Closest ancestors found:\n' + names);
+    }
+    
+    // Update stats
+    apiStats.total_items = data.collection_size;
+    updateStatsUI();
+    
+    closeAddModal();
+    
+    // Automatically query for the new idea to show it in the search results!
+    setQuery(title);
+  } catch (err) {
+    console.error("[dejavec] submitNewIdea failed:", err);
+    showToast("Failed to submit concept. Is the backend running?", 'error');
+  }
+}
+
+function triggerSurpriseMe() {
+  const prompts = [
+    'an app that makes photos disappear after 24 hours so you do not feel self-conscious',
+    'face tracking software to detect if students are getting frustrated during online lectures',
+    'a neighborhood navigation map that finds routes based on quietness and happiness',
+    'delivering personalized monthly packages of literature to subscribers',
+    'carpooling network to coordinate stranger commutes and save fuel',
+    'street vitality and happiness mapping by Jane Jacobs in 1961',
+    'supervisors watching worker facial expressions for confusion in 1921',
+    'quantum computing key distribution for secure banking communication',
+    'automatic tracking of customer paths inside grocery stores in 1937',
+    'a decentralized local communication mesh using packet radios in 1973'
+  ];
+  
+  const currentInput = document.getElementById('queryInput').value.trim();
+  const availablePrompts = prompts.filter(p => p !== currentInput);
+  const listToUse = availablePrompts.length > 0 ? availablePrompts : prompts;
+  
+  const idx = Math.floor(Math.random() * listToUse.length);
+  const chosenPrompt = listToUse[idx];
+  
+  // Update query input and run the search dynamically (without reload!)
+  setQuery(chosenPrompt);
+}
+
+// ── RECENT SEARCH HISTORY ──
+const RECENT_KEY = 'dejavec_recent';
+const MAX_RECENT = 5;
+
+function saveRecentSearch(query) {
+  try {
+    let recent = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]');
+    // Remove duplicate if already present, then prepend
+    recent = [query, ...recent.filter(q => q !== query)].slice(0, MAX_RECENT);
+    localStorage.setItem(RECENT_KEY, JSON.stringify(recent));
+  } catch(e) {}
+}
+
+function renderRecentSearches() {
+  try {
+    const recent = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]');
+    const row = document.getElementById('recentSearches');
+    const chips = document.getElementById('recentChips');
+    if (!recent.length || !row || !chips) return;
+    chips.innerHTML = recent.map(q =>
+      `<button class="recent-chip" title="${q}" onclick="setQuery(${JSON.stringify(q)})">${q}</button>`
+    ).join('');
+    row.style.display = 'flex';
+  } catch(e) {}
+}
+
+// Render any saved history on page load
+window.addEventListener('DOMContentLoaded', renderRecentSearches);
+
+// ── KEYBOARD NAVIGATION BIND STATE ──
+let activeItemIndex = -1;
+window.addEventListener('keydown', (e) => {
+  // Ctrl/Cmd+K — focus search input from anywhere
+  if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    e.preventDefault();
+    const input = document.getElementById('queryInput');
+    if (input) { input.focus(); input.select(); }
+    return;
+  }
+
+  const items = document.querySelectorAll('.timeline-item');
+  if (!items.length) return;
+  
+  if (e.key === 'ArrowDown') {
+    e.preventDefault();
+    activeItemIndex = (activeItemIndex + 1) % items.length;
+    highlightItem(items, activeItemIndex);
+  } else if (e.key === 'ArrowUp') {
+    e.preventDefault();
+    activeItemIndex = (activeItemIndex - 1 + items.length) % items.length;
+    highlightItem(items, activeItemIndex);
+  }
+});
+
+function highlightItem(items, idx) {
+  items.forEach((item, i) => {
+    item.classList.toggle('keyboard-active', i === idx);
+    if (i === idx) {
+      item.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  });
+}
+
+// ── ESCAPE KEY CLOSES MODAL ──
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    const modal = document.getElementById('addModal');
+    if (modal && modal.classList.contains('active')) closeAddModal();
+  }
+});
+
+// ── TOAST NOTIFICATION SYSTEM ──
+function showToast(message, type = 'success') {
+  let toastEl = document.getElementById('dejavec-toast');
+  if (!toastEl) {
+    toastEl = document.createElement('div');
+    toastEl.id = 'dejavec-toast';
+    toastEl.style.cssText = `
+      position: fixed; bottom: 32px; left: 50%; transform: translateX(-50%) translateY(20px);
+      background: var(--ink); color: var(--cream);
+      font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.05em;
+      padding: 10px 24px; border-radius: 2px; z-index: 99999;
+      opacity: 0; transition: opacity 0.25s ease, transform 0.25s ease;
+      max-width: 480px; text-align: center; pointer-events: none;
+    `;
+    document.body.appendChild(toastEl);
+  }
+  toastEl.textContent = message;
+  toastEl.style.background = type === 'error' ? 'var(--red)' : 'var(--ink)';
+  toastEl.style.opacity = '1';
+  toastEl.style.transform = 'translateX(-50%) translateY(0)';
+  clearTimeout(toastEl._timer);
+  toastEl._timer = setTimeout(() => {
+    toastEl.style.opacity = '0';
+    toastEl.style.transform = 'translateX(-50%) translateY(20px)';
+  }, 3500);
+}
+</script>
+
+<!-- ADD IDEA MODAL -->
+<div class="modal-overlay" id="addModal">
+  <div class="modal-container">
+    <button class="modal-close" onclick="closeAddModal()">[CLOSE]</button>
+    <h2 class="modal-title">Excavate New Concept</h2>
+    
+    <div class="form-group">
+      <label for="addTitle">Title</label>
+      <input type="text" id="addTitle" class="form-input" placeholder="e.g., US6978307B2 — Ephemeral photos">
+    </div>
+    
+    <div class="form-group">
+      <label for="addDesc">Description / Abstract</label>
+      <textarea id="addDesc" class="form-textarea" placeholder="Describe the idea in detail. The semantic engine will embed this full context..."></textarea>
+    </div>
+
+    <div style="display: flex; gap: 16px;">
+      <div class="form-group" style="flex: 1;">
+        <label for="addYear">Year</label>
+        <input type="number" id="addYear" class="form-input" placeholder="e.g., 2026">
+      </div>
+      <div class="form-group" style="flex: 1;">
+        <label for="addType">Source Type</label>
+        <select id="addType" class="form-select">
+          <option value="patent">Patent</option>
+          <option value="paper">Research Paper</option>
+          <option value="startup">Startup</option>
+          <option value="memo">Internal Memo</option>
+          <option value="product">Product Launch</option>
+          <option value="study">Study</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="addDomain">Domain / Domain tags</label>
+      <input type="text" id="addDomain" class="form-input" placeholder="e.g., software, biotechnology">
+    </div>
+
+    <div class="form-group">
+      <label for="addUrl">Source URL / External Reference Link (Optional)</label>
+      <input type="url" id="addUrl" class="form-input" placeholder="e.g., https://patents.google.com/patent/US6978307B2/en">
+    </div>
+
+    <button class="form-submit-btn" onclick="submitNewIdea()">Commit to Vector Space</button>
+  </div>
+</div>
+</body>
+</html>

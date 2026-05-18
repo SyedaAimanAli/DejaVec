@@ -1,0 +1,34 @@
+# Virtual environment files
+venv/
+.venv/
+env/
+ENV/
+*.venv
+
+# Python caching & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local vector database storage
+qdrant_db/
+
+# OS-specific temporary metadata files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# User specific model caches or environments
+.cache/
+.huggingface/
+huggingface/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
